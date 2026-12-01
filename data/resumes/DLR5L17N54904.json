@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N54904",
+ "texte": "PIONANR5L17B3174",
+ "tentatives": 1,
+ "longueur": 1443,
+ "statut": "publie",
+ "resume": "Le texte prévoit une majoration de la pension alimentaire au bénéfice du parent assurant la charge effective de l'enfant si l'autre parent s'abstient volontairement d'exercer son droit de visite et d'hébergement fixé par une décision judiciaire ou un acte exécutoire, sans accord préalable. Cette majoration s'applique à partir du troisième manquement constaté sur une période de douze mois et est due pour une durée d'un an. Son montant varie selon les modalités du droit initialement fixé, et les sommes sont exclusivement affectées à l'entretien et à l'éducation de l'enfant.",
+ "modele": "gemini:gemini-flash-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-01T22:53+00:00"
+}

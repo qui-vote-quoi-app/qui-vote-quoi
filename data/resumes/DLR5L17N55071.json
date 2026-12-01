@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N55071",
+ "texte": "PIONANR5L17B3306",
+ "tentatives": 1,
+ "longueur": 4850,
+ "statut": "publie",
+ "resume": "Le texte interdit l'acquisition d'un animal de compagnie aux personnes condamnées à une interdiction définitive d'en détenir. Lors de la cession d'un chien ou d'un chat, les professionnels et refuges doivent vérifier cette absence de condamnation grâce à une attestation délivrée par le ministère de l'agriculture après consultation du casier judiciaire. Le texte rend également obligatoire le prononcé de la peine complémentaire d'interdiction de détention d'un animal en cas de condamnation pour des délits de maltraitance animale, sauf décision motivée du juge.",
+ "modele": "gemini:gemini-flash-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-01T22:53+00:00"
+}
