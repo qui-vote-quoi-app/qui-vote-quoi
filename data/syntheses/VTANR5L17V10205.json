@@ -1,8 +1,120 @@
 {
  "uid": "VTANR5L17V10205",
  "num": 10205,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-01T22:52:28+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N081",
+ "seance_jour": "lundi 30 novembre 2026",
+ "contexte": "L'Assemblée nationale examine en première lecture une proposition de loi visant à renforcer les interdictions de détenir un animal grâce à la création d'un fichier national. Le texte suscite des débats sur l'étendue des mesures de protection animale et les moyens de contrôle associés.",
+ "pour": [
+  {
+   "resume": "La création d'un fichier national garantit l'exécution des décisions de justice et prévient la récidive en évitant que des animaux ne soient confiés à des personnes condamnées pour maltraitance.",
+   "citation": "Si le dispositif que nous avons examiné diffère de celui que j'avais proposé, il satisfait une même exigence : garantir l'exécution des décisions de justice et prévenir la récidive.",
+   "acteur": "PA840135",
+   "nom": "M. Alexandre Dufosset",
+   "qualite": "",
+   "syceron": [
+    "4243421"
+   ]
+  },
+  {
+   "resume": "Le texte constitue une avancée utile dans la lutte contre la maltraitance animale, même s'il ne répond pas à l'ensemble des ambitions en la matière.",
+   "citation": "Nous considérons néanmoins qu'elles constituent une avancée utile dans la lutte contre la maltraitance animale. Parce que la protection des animaux exige des actes, parce que les décisions de justice doivent être respectées",
+   "acteur": "PA840135",
+   "nom": "M. Alexandre Dufosset",
+   "qualite": "",
+   "syceron": [
+    "4243421"
+   ]
+  },
+  {
+   "resume": "Garantir l'application effective de l'interdiction de détenir un animal prononcée par la justice est une avancée positive.",
+   "citation": "Nous ne voterons néanmoins pas contre cette proposition de loi : garantir, quand elle a été prononcée, l'interdiction de détenir un animal est malgré tout une avancée.",
+   "acteur": "PA793744",
+   "nom": "Mme Anne Stambach-Terrenoir",
+   "qualite": "",
+   "syceron": [
+    "4243430",
+    "4243433",
+    "4243436",
+    "4243438",
+    "4243440",
+    "4243442",
+    "4243444",
+    "4243446",
+    "4243448",
+    "4243450",
+    "4243453",
+    "4243455",
+    "4243458",
+    "4243460",
+    "4243462",
+    "4243649",
+    "4243464",
+    "4243467"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le texte est qualifié de loi d'affichage minimale et écrite en urgence, ne prévoyant aucun moyen de contrôle suffisant.",
+   "citation": "Cette loi, mal écrite, n'est qu'une loi d'affichage, puisqu'elle ne prévoit aucun moyen de contrôle.",
+   "acteur": "PA793744",
+   "nom": "Mme Anne Stambach-Terrenoir",
+   "qualite": "",
+   "syceron": [
+    "4243430",
+    "4243433",
+    "4243436",
+    "4243438",
+    "4243440",
+    "4243442",
+    "4243444",
+    "4243446",
+    "4243448",
+    "4243450",
+    "4243453",
+    "4243455",
+    "4243458",
+    "4243460",
+    "4243462",
+    "4243649",
+    "4243464",
+    "4243467"
+   ]
+  },
+  {
+   "resume": "Le dispositif de création d'attestation risque de constituer une usine à gaz donnant accès à des données personnelles sensibles sans consultation préalable de la Cnil.",
+   "citation": "Vous y greffez de plus une véritable usine à gaz : la création de l'attestation est l'occasion de donner au ministère de l'agriculture un accès à des données personnelles sensibles.",
+   "acteur": "PA793744",
+   "nom": "Mme Anne Stambach-Terrenoir",
+   "qualite": "",
+   "syceron": [
+    "4243430",
+    "4243433",
+    "4243436",
+    "4243438",
+    "4243440",
+    "4243442",
+    "4243444",
+    "4243446",
+    "4243448",
+    "4243450",
+    "4243453",
+    "4243455",
+    "4243458",
+    "4243460",
+    "4243462",
+    "4243649",
+    "4243464",
+    "4243467"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-02T04:32:05+00:00",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "derniere_tentative": "2026-12-02T04:32:05+00:00"
 }

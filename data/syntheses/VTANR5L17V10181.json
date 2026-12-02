@@ -1,8 +1,81 @@
 {
  "uid": "VTANR5L17V10181",
  "num": 10181,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-01T22:52:28+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N080",
+ "seance_jour": "lundi 30 novembre 2026",
+ "contexte": "L'Assemblée nationale examine, en première lecture, une proposition de loi visant à assurer une meilleure équité pour les familles monoparentales en cas de non-respect du droit de visite et d'hébergement. Le texte prévoit notamment une majoration de la pension alimentaire lorsque le parent titulaire de ce droit s'abstient volontairement de l'exercer, afin de compenser la charge financière reportée sur l'autre parent.",
+ "pour": [
+  {
+   "resume": "Le non-exercice du droit de visite engendre des coûts matériels et logistiques que le parent gardien, souvent une mère, doit assumer seul sans compensation financière adaptée.",
+   "citation": "C'est lui qui supporte les conséquences concrètes du désengagement de l'autre, sans que la contribution financière initialement fixée soit nécessairement adaptée à cette nouvelle réalité.",
+   "acteur": "PA721584",
+   "nom": "M. Jean Terlier",
+   "qualite": "",
+   "syceron": [
+    "4243348"
+   ]
+  },
+  {
+   "resume": "Le dispositif s'appuie sur une simplification juridique en intégrant la majoration directement dans les titres fixant la pension, évitant ainsi de multiplier les contentieux lourds et coûteux.",
+   "citation": "Plutôt que de créer une procédure supplémentaire, assortie de ses propres conditions de déclenchement et de ses modalités de constatation, nous avons choisi d'inscrire directement le principe de la majoration dans les titres qui fixent la pension alimentaire.",
+   "acteur": "PA721584",
+   "nom": "M. Jean Terlier",
+   "qualite": "",
+   "syceron": [
+    "4243348"
+   ]
+  },
+  {
+   "resume": "La loi introduit des garde-fous stricts, préservant les accords mutuels entre parents et évitant toute application automatique en cas de motif légitime ou de concertation préalable.",
+   "citation": "Ce texte ne crée aucune sanction pénale. Il ne transforme pas le droit de visite en obligation. Il écarte la majoration lorsque l'autre parent a donné son accord ou s'il existe un motif légitime.",
+   "acteur": "PA795374",
+   "nom": "M. Pascal Lecamp",
+   "qualite": "",
+   "syceron": [
+    "4243215"
+   ]
+  },
+  {
+   "resume": "Cette mesure constitue une réponse concrète contre la violence économique subie par les familles monoparentales et réaffirme l'obligation de subvenir aux besoins de l'enfant.",
+   "citation": "Nous devons rappeler un principe fondamental : le droit de visite et d'hébergement est un droit, mais la contribution à l'entretien et à l'éducation de son enfant est une obligation.",
+   "acteur": "PA721584",
+   "nom": "M. Jean Terlier",
+   "qualite": "",
+   "syceron": [
+    "4243348"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "L'instauration d'une contrainte financière liée au non-exercice du droit de visite comporte le risque d'inciter certains parents à exercer ce droit au détriment de l'intérêt supérieur de l'enfant.",
+   "citation": "expliqué que faire payer davantage les pères quand ils n'exercent pas leur droit de visite et d'hébergement pouvait aboutir à ce que des pères exercent ce droit au détriment de l'intérêt de l'enfant.",
+   "acteur": "PA791824",
+   "nom": "Mme Sarah Legrain",
+   "qualite": "",
+   "syceron": [
+    "4243568",
+    "4243860"
+   ]
+  },
+  {
+   "resume": "Certains collectifs de mères isolées ont exprimé des inquiétudes quant aux effets pervers potentiels de cette contrainte financière.",
+   "citation": "les collectifs de mères isolées vous l'ont expliqué lors des auditions. Ils vous ont dit que les mères en avaient assez des difficultés de recouvrement des pensions alimentaires et qu'elles souffraient que les pères ne respectent pas les droits de visite, mais ils ont également dit qu'elles s'inquiétaient de l'effet que la loi pourrait avoir en créant une contrainte financière.",
+   "acteur": "PA791824",
+   "nom": "Mme Sarah Legrain",
+   "qualite": "",
+   "syceron": [
+    "4243568",
+    "4243860"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-02T04:33:25+00:00",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "derniere_tentative": "2026-12-02T04:33:25+00:00"
 }
