@@ -1,8 +1,8 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e2feb6-6619adc353f4a\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e2feb6-6619fe01c61c8\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d1f158-6619ca4d391ef\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"af2506-661990a89fd3d\""
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"af2b64-661a31913e87b\""
  },
  "dernier_num": 10215,
  "cr_index": {
@@ -690,7 +690,7 @@
   "xml/compteRendu/CRSANR5L17S2027O1N082.xml": "RUANR5L17S2027IDS31104",
   "xml/compteRendu/CRSANR5L17S2027O1N081.xml": "RUANR5L17S2027IDS31100"
  },
- "derniere_execution": "2026-12-02T04:33:32+00:00",
+ "derniere_execution": "2026-12-02T11:19:19+00:00",
  "dernier_quotidien": "2026-12-02T04:33:32+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
