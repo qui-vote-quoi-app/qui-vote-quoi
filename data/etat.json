@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e0c102-66195d1b27440\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e2feb6-6619adc353f4a\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d1e36c-6618887195d07\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"af06d3-66195b03564b1\""
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"af1dbb-661975ce4cecc\""
  },
- "dernier_num": 10215,
+ "dernier_num": 10258,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -688,7 +688,7 @@
   "xml/compteRendu/CRSANR5L17S2027O1N079.xml": "RUANR5L17S2027IDS31070",
   "xml/compteRendu/CRSANR5L17S2027O1N080.xml": "RUANR5L17S2027IDS31099"
  },
- "derniere_execution": "2026-12-01T22:54:05+00:00",
+ "derniere_execution": "2026-12-02T00:30:13+00:00",
  "dernier_quotidien": "2026-12-01T22:54:05+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
@@ -768,7 +768,17 @@
    "id": 25,
    "legende": "✅ <b>Renforcer les interdictions de détenir un animal par la création d’un fichier national</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte interdit l'acquisition d'un animal de compagnie aux personnes condamnées à une interdiction définitive d'en détenir. Lors de la cession d'un chien ou d'un chat, les professionnels et refuges doivent vérifier cette absence de condamnation grâce à une attestation délivrée par le ministère de l'agriculture après consultation du casier judiciaire. Le texte rend également obligatoire le prononcé de la peine complémentaire d'interdiction de détention d'un animal en cas de condamnation pour des délits de maltrait</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n⬜ LFI-NFP\n\n#Lois",
    "dossier": "DLR5L17N55071"
+  },
+  "10227": {
+   "id": 27,
+   "legende": "✅ <b>Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie les conditions de reconnaissance et d'indemnisation des victimes des essais nucléaires français. Il redéfinit les critères géographiques et temporels d'exposition, assouplit les modalités de transmission des demandes pour les ayants droit, instaure une présomption d'exposition et crée une commission dédiée au suivi et à l'évaluation des dépenses de santé pour les organismes d'assurance maladie.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · NI\n⬜ RN · UDR\n\n#Defense",
+   "dossier": "DLR5L17N53276"
+  },
+  "10258": {
+   "id": 28,
+   "legende": "✅ <b>Interdire la vente de chiens et de chats dans les foires et salons</b> · adopté\n\n<blockquote>Vote final de l'Assemblée sur l'ensemble de la proposition de loi (texte déposé par des parlementaires), en première lecture, après l'examen de tous ses articles.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · GDR · UDR · NI\n⬜ LIOT\n\n#AffairesEconomiques",
+   "dossier": "DLR5L17N50645"
   }
  },
- "canal_maj": "2026-12-01"
+ "canal_maj": "2026-12-02"
 }
