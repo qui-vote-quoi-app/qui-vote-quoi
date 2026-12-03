@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N50645",
+ "texte": "PIONANR5L17B0388",
+ "tentatives": 1,
+ "longueur": 176,
+ "statut": "publie",
+ "resume": "Le texte modifie le code rural et de la pêche maritime afin d'interdire la vente de chiens et de chats dans l'ensemble des foires et salons. Il supprime l'autorisation qui permettait jusqu'alors cette commercialisation dans les manifestations spécifiquement consacrées aux animaux.",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-03T04:12+00:00"
+}

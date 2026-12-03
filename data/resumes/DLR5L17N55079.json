@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N55079",
+ "texte": "PIONANR5L17B3314",
+ "tentatives": 1,
+ "longueur": 9988,
+ "statut": "publie",
+ "resume": "Le texte autorise la recherche d'anomalies chromosomiques sur les embryons in vitro dans le cadre d'une assistance médicale à la procréation, selon des critères précis liés à l'âge maternel, aux échecs d'implantation, aux fausses couches à répétition ou à des anomalies génétiques. Il permet également l'examen des embryons issus de zygotes présentant des anomalies de pronucléi pour déterminer leur constitution chromosomique. Enfin, il prévoit une prise en charge par l'assurance maladie, un suivi par l'Agence de la biomédecine et une évaluation transmise au Parlement.",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-03T04:06+00:00"
+}

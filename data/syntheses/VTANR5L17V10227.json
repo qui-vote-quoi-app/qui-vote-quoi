@@ -1,8 +1,60 @@
 {
  "uid": "VTANR5L17V10227",
  "num": 10227,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-02T00:29:38+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N082",
+ "seance_jour": "mardi 01 décembre 2026",
+ "contexte": "L'Assemblée nationale examine en deuxième lecture la proposition de loi visant à reconnaître les victimes de l'exposition aux essais nucléaires français et à améliorer leur indemnisation. Ce débat aborde la question de la reconnaissance de cette dette historique envers les populations concernées.",
+ "pour": [
+  {
+   "resume": "L'adoption de ce texte est un acte de dignité pour répondre à l'appel des Polynésiens demandant à l'État de respecter ses engagements.",
+   "citation": "C'est avec dignité que les Polynésiens appellent l'État à respecter la parole donnée et ses engagements, à ne pas parler - comme l'a fait Mme la ministre - de celles et ceux qui ont survécu à un cancer comme de pauvres statistiques",
+   "acteur": "PA796078",
+   "nom": "Mme Estelle Youssouffa",
+   "qualite": "",
+   "syceron": [
+    "4245034"
+   ]
+  },
+  {
+   "resume": "Il est nécessaire d'assumer l'histoire et la dette de l'Hexagone envers la Polynésie.",
+   "citation": "Il faut avoir l'honnêteté d'assumer son histoire et se montrer à la hauteur de la dette que l'Hexagone a envers la Polynésie.",
+   "acteur": "PA796078",
+   "nom": "Mme Estelle Youssouffa",
+   "qualite": "",
+   "syceron": [
+    "4245034"
+   ]
+  },
+  {
+   "resume": "La moitié des victimes présumées étant déjà décédée soixante ans après le début des essais, il faut agir d'urgence pour solder ce dossier.",
+   "citation": "Je rappelle que les essais nucléaires ont démarré il y a soixante ans et que la moitié des 15 000 victimes présumées est déjà décédée. Nous espérons pouvoir solder ce problème avant que l'autre moitié ne meure.",
+   "acteur": "PA840235",
+   "nom": "M. Moerani Frébault",
+   "qualite": "",
+   "syceron": [
+    "4245037"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "L'élaboration de la loi ne doit pas se faire sous le coup de l'émotion, ce qui risque de fragiliser le texte de protection des populations.",
+   "citation": "J'ai ressenti un grand malaise pendant nos débats en constatant que nous légiférions sous le coup de l'émotion, qui n'est pas bonne conseillère. Les textes que nous votons sont essentiels pour protéger et pour aider les Polynésiens, et j'ai peur que nous ne fragilisions l'édifice en nous laissant guider par l'émotion.",
+   "acteur": "PA719914",
+   "nom": "Mme Geneviève Darrieussecq",
+   "qualite": "",
+   "syceron": [
+    "4245030",
+    "4245032"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-03T04:03:11+00:00",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "derniere_tentative": "2026-12-03T04:03:11+00:00"
 }

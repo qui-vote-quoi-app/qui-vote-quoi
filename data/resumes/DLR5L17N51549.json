@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N51549",
+ "texte": "PIONANR5L17B0983",
+ "tentatives": 1,
+ "longueur": 16134,
+ "statut": "publie",
+ "resume": "Le texte institue un ordre national obligatoire regroupant tous les audioprothésistes habilités à exercer en France. Il prévoit qu'un décret en Conseil d'État précise la définition des actes professionnels et les conditions d'appareillage des patients après avis de l'Académie nationale de médecine. Enfin, il intègre les audioprothésistes au sein des instances disciplinaires du code de la sécurité sociale.",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-03T04:09+00:00"
+}

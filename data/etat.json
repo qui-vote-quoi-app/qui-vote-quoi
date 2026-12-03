@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e2feb6-6619fe01c61c8\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d1f158-6619ca4d391ef\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"af2b64-661a31913e87b\""
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e41fb9-661aef770f699\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d1fd33-661b0c2cc4ea1\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b00f22-661ad284ad270\""
  },
- "dernier_num": 10215,
+ "dernier_num": 10285,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -690,8 +690,8 @@
   "xml/compteRendu/CRSANR5L17S2027O1N082.xml": "RUANR5L17S2027IDS31104",
   "xml/compteRendu/CRSANR5L17S2027O1N081.xml": "RUANR5L17S2027IDS31100"
  },
- "derniere_execution": "2026-12-02T11:19:19+00:00",
- "dernier_quotidien": "2026-12-02T04:33:32+00:00",
+ "derniere_execution": "2026-12-03T04:12:30+00:00",
+ "dernier_quotidien": "2026-12-03T04:12:30+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -774,15 +774,26 @@
    "debat": true
   },
   "10227": {
-   "id": 27,
+   "id": 30,
    "legende": "✅ <b>Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie les conditions de reconnaissance et d'indemnisation des victimes des essais nucléaires français. Il redéfinit les critères géographiques et temporels d'exposition, assouplit les modalités de transmission des demandes pour les ayants droit, instaure une présomption d'exposition et crée une commission dédiée au suivi et à l'évaluation des dépenses de santé pour les organismes d'assurance maladie.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · NI\n⬜ RN · UDR\n\n#Defense",
-   "dossier": "DLR5L17N53276"
+   "dossier": "DLR5L17N53276",
+   "debat": true
   },
   "10258": {
-   "id": 28,
-   "legende": "✅ <b>Interdire la vente de chiens et de chats dans les foires et salons</b> · adopté\n\n<blockquote>Vote final de l'Assemblée sur l'ensemble de la proposition de loi (texte déposé par des parlementaires), en première lecture, après l'examen de tous ses articles.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · GDR · UDR · NI\n⬜ LIOT\n\n#AffairesEconomiques",
+   "id": 31,
+   "legende": "✅ <b>Interdire la vente de chiens et de chats dans les foires et salons</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie le code rural et de la pêche maritime afin d'interdire la vente de chiens et de chats dans l'ensemble des foires et salons. Il supprime l'autorisation qui permettait jusqu'alors cette commercialisation dans les manifestations spécifiquement consacrées aux animaux.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · GDR · UDR · NI\n⬜ LIOT\n\n#AffairesEconomiques",
    "dossier": "DLR5L17N50645"
+  },
+  "10271": {
+   "id": 32,
+   "legende": "✅ <b>Création d’un ordre national des audioprothésistes</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte institue un ordre national obligatoire regroupant tous les audioprothésistes habilités à exercer en France. Il prévoit qu'un décret en Conseil d'État précise la définition des actes professionnels et les conditions d'appareillage des patients après avis de l'Académie nationale de médecine. Enfin, il intègre les audioprothésistes au sein des instances disciplinaires du code de la sécurité sociale.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · DEM · HOR · LIOT · UDR · NI\n🟥 LFI-NFP · ECOS · GDR\n\n#AffairesSociales",
+   "dossier": "DLR5L17N51549"
+  },
+  "10285": {
+   "id": 33,
+   "legende": "✅ <b>Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte autorise la recherche d'anomalies chromosomiques sur les embryons in vitro dans le cadre d'une assistance médicale à la procréation, selon des critères précis liés à l'âge maternel, aux échecs d'implantation, aux fausses couches à répétition ou à des anomalies génétiques. Il permet également l'examen des embryons issus de zygotes présentant des anomalies de pronucléi pour déterminer leur constitution chromosomique. Enfin, il prévoit une prise en charge par l'assurance maladie, un suivi par l'Agence de la b</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 EPR · LFI-NFP · SOC · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n🟥 RN · DR\n\n#AffairesSociales",
+   "dossier": "DLR5L17N55079"
   }
  },
- "canal_maj": "2026-12-02"
+ "canal_maj": "2026-12-03"
 }
