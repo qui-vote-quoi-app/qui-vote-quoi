@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L16N46821",
+ "texte": "PIONANR5L17B0109",
+ "tentatives": 1,
+ "longueur": 5651,
+ "statut": "publie",
+ "resume": "Le texte crée un cadre spécifique dans le code du patrimoine pour réprimer les fraudes en matière artistique. Il punit la réalisation, la modification ou la diffusion d'œuvres d'art ou d'objets de collection trompeurs, ainsi que les tromperies sur leur provenance, prévoyant des peines d'emprisonnement et d'amende modulées selon la gravité et les circonstances des infractions. Enfin, il prévoit des peines complémentaires pour les personnes physiques et morales, autorise la confiscation ou la destruction des faux et abroge l'ancienne législation de 1895.",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-04T21:13+00:00"
+}
