@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e43a3b-661b907b60238\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d1fd33-661b0c2cc4ea1\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b02e69-661b8e43b97d1\""
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e6a483-661c315f5cbef\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d20776-661c4df7728c6\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b05f97-661c4a0969ee8\""
  },
- "dernier_num": 10285,
+ "dernier_num": 10348,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -688,10 +688,15 @@
   "xml/compteRendu/CRSANR5L17S2027O1N079.xml": "RUANR5L17S2027IDS31070",
   "xml/compteRendu/CRSANR5L17S2027O1N080.xml": "RUANR5L17S2027IDS31099",
   "xml/compteRendu/CRSANR5L17S2027O1N082.xml": "RUANR5L17S2027IDS31104",
-  "xml/compteRendu/CRSANR5L17S2027O1N081.xml": "RUANR5L17S2027IDS31100"
+  "xml/compteRendu/CRSANR5L17S2027O1N081.xml": "RUANR5L17S2027IDS31100",
+  "xml/compteRendu/CRSANR5L17S2027O1N087.xml": "RUANR5L17S2027IDS31102",
+  "xml/compteRendu/CRSANR5L17S2027O1N084.xml": "RUANR5L17S2027IDS31106",
+  "xml/compteRendu/CRSANR5L17S2027O1N083.xml": "RUANR5L17S2027IDS31105",
+  "xml/compteRendu/CRSANR5L17S2027O1N085.xml": "RUANR5L17S2027IDS31107",
+  "xml/compteRendu/CRSANR5L17S2027O1N086.xml": "RUANR5L17S2027IDS31101"
  },
- "derniere_execution": "2026-12-03T15:19:59+00:00",
- "dernier_quotidien": "2026-12-03T04:12:30+00:00",
+ "derniere_execution": "2026-12-04T05:44:31+00:00",
+ "dernier_quotidien": "2026-12-04T05:44:31+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -782,18 +787,44 @@
   "10258": {
    "id": 31,
    "legende": "✅ <b>Interdire la vente de chiens et de chats dans les foires et salons</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie le code rural et de la pêche maritime afin d'interdire la vente de chiens et de chats dans l'ensemble des foires et salons. Il supprime l'autorisation qui permettait jusqu'alors cette commercialisation dans les manifestations spécifiquement consacrées aux animaux.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · GDR · UDR · NI\n⬜ LIOT\n\n#AffairesEconomiques",
-   "dossier": "DLR5L17N50645"
+   "dossier": "DLR5L17N50645",
+   "debat": true
   },
   "10271": {
    "id": 32,
    "legende": "✅ <b>Création d’un ordre national des audioprothésistes</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte institue un ordre national obligatoire regroupant tous les audioprothésistes habilités à exercer en France. Il prévoit qu'un décret en Conseil d'État précise la définition des actes professionnels et les conditions d'appareillage des patients après avis de l'Académie nationale de médecine. Enfin, il intègre les audioprothésistes au sein des instances disciplinaires du code de la sécurité sociale.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · DEM · HOR · LIOT · UDR · NI\n🟥 LFI-NFP · ECOS · GDR\n\n#AffairesSociales",
-   "dossier": "DLR5L17N51549"
+   "dossier": "DLR5L17N51549",
+   "debat": true
   },
   "10285": {
    "id": 33,
    "legende": "✅ <b>Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte autorise la recherche d'anomalies chromosomiques sur les embryons in vitro dans le cadre d'une assistance médicale à la procréation, selon des critères précis liés à l'âge maternel, aux échecs d'implantation, aux fausses couches à répétition ou à des anomalies génétiques. Il permet également l'examen des embryons issus de zygotes présentant des anomalies de pronucléi pour déterminer leur constitution chromosomique. Enfin, il prévoit une prise en charge par l'assurance maladie, un suivi par l'Agence de la b</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 EPR · LFI-NFP · SOC · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n🟥 RN · DR\n\n#AffairesSociales",
-   "dossier": "DLR5L17N55079"
+   "dossier": "DLR5L17N55079",
+   "debat": true
+  },
+  "10286": {
+   "id": 35,
+   "legende": "✅ <b>Faire reconnaître l’origine professionnelle du cancer du sein</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte invite le Gouvernement à inscrire par décret le cancer du sein dans les tableaux de maladies professionnelles, sur la base des expositions scientifiques établies. Il l'incite également à développer la recherche épidémiologique consacrée aux cancers d’origine professionnelle touchant les femmes. Enfin, il appelle à renforcer la prévention de la santé au travail dans les secteurs professionnels concernés et à améliorer l'information des salariés sur leurs droits.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
+   "dossier": "DLR5L17N55118",
+   "debat": true
+  },
+  "10287": {
+   "id": 36,
+   "legende": "✅ <b>La réparation des préjudices résultant de la traite et de l'esclavage</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte institue un comité de personnalités qualifiées chargé de déterminer le préjudice et les conditions de réparation de la traite négrière et de l'esclavage. Il crée un second comité pour évaluer les sommes dues à Haïti concernant la rançon de 1825 et étudier les modalités de leur restitution. Enfin, il prévoit une compensation financière pour l'État.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 EPR · LFI-NFP · SOC · ECOS · DEM · LIOT · GDR · NI\n⬜ RN · DR · HOR · UDR\n\n#Lois",
+   "dossier": "DLR5L17N54448",
+   "debat": true
+  },
+  "10288": {
+   "id": 37,
+   "legende": "✅ <b>Mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie les règles de reconnaissance et d'indemnisation des catastrophes naturelles liées au retrait-gonflement des argiles. Il impose la motivation détaillée des refus, fixe des critères de sécheresse fondés sur l'humidité des sols et instaure une présomption de causalité en cas d'arrêté. Il prévoit la prise en charge par l'assureur de l'expertise, de l'étude de sol et de la contre-expertise d'assuré, encadre le statut des experts et crée des labels spécialisés. Il autorise aussi l'utilisation de l'indemn</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n\n#Finances",
+   "dossier": "DLR5L16N47217"
+  },
+  "10315": {
+   "id": 38,
+   "legende": "✅ <b>Garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte oblige les commerces de détail alimentaire de plus de 400 mètres carrés appartenant à un réseau d'au moins cinq enseignes à proposer de manière permanente un panier de denrées alimentaires favorables à la santé à prix coûtant. Ce panier doit comporter un nombre minimal de références issues de recommandations nutritionnelles et d'une proportion de produits biologiques, clairement identifiées en magasin et en ligne. Le texte interdit de reporter le coût de ce dispositif sur les producteurs agricoles et sanct</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 LFI-NFP · SOC · ECOS · LIOT · GDR · NI\n🟥 EPR · DR · DEM · HOR · UDR\n⬜ RN\n\n#AffairesEconomiques",
+   "dossier": "DLR5L17N55142",
+   "debat": true
   }
  },
- "canal_maj": "2026-12-03"
+ "canal_maj": "2026-12-04"
 }

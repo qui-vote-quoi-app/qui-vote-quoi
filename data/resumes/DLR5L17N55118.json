@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N55118",
+ "texte": "PNREANR5L17B3346",
+ "tentatives": 1,
+ "longueur": 3458,
+ "statut": "publie",
+ "resume": "Le texte invite le Gouvernement à inscrire par décret le cancer du sein dans les tableaux de maladies professionnelles, sur la base des expositions scientifiques établies. Il l'incite également à développer la recherche épidémiologique consacrée aux cancers d’origine professionnelle touchant les femmes. Enfin, il appelle à renforcer la prévention de la santé au travail dans les secteurs professionnels concernés et à améliorer l'information des salariés sur leurs droits.",
+ "modele": "gemini:gemini-flash-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-04T05:44+00:00"
+}

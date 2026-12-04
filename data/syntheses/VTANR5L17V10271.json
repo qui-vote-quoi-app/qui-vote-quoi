@@ -1,8 +1,71 @@
 {
  "uid": "VTANR5L17V10271",
  "num": 10271,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-03T04:00:34+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N084",
+ "seance_jour": "mercredi 02 décembre 2026",
+ "contexte": "L'Assemblée nationale examine en première lecture la proposition de loi portant création d'un ordre national des audioprothésistes. Ce texte vise à doter la profession d'une instance de régulation pour encadrer les pratiques, renforcer la déontologie et protéger les patients. Le projet suscite des débats sur l'efficacité des ordres professionnels et la gestion du secteur de l'audition.",
+ "pour": [
+  {
+   "resume": "La création de l'ordre professionnel garantit une meilleure qualité et sécurité des soins tout en renforçant la déontologie.",
+   "citation": "La création d'un ordre professionnel doit répondre à plusieurs objectifs : garantir des pratiques de meilleure qualité et plus sûres, renforcer la déontologie et le respect des règles éthiques, mieux protéger les patients",
+   "acteur": "PA794678",
+   "nom": "M. Thierry Frappé",
+   "qualite": "",
+   "syceron": [
+    "4246433"
+   ]
+  },
+  {
+   "resume": "L'instance ordinale offre une reconnaissance institutionnelle et constitue un outil de régulation indispensable pour la profession.",
+   "citation": "La création de l'ordre constitue au moins une reconnaissance institutionnelle, mais l'ordre sera aussi un véritable outil de régulation de la profession.",
+   "acteur": "PA794678",
+   "nom": "M. Thierry Frappé",
+   "qualite": "",
+   "syceron": [
+    "4246433"
+   ]
+  },
+  {
+   "resume": "L'ordre structure la profession et apporte une garantie supplémentaire de sécurité pour les patients et leurs familles.",
+   "citation": "Créer un ordre professionnel est un acte très important, qui permet de structurer et de reconnaître une profession. C'est une sécurité apportée aux patients et à leurs familles.",
+   "acteur": "PA720154",
+   "nom": "Mme Nicole Dubré-Chirat",
+   "qualite": "",
+   "syceron": [
+    "4246438"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le texte confie l'autorégulation à la profession elle-même au lieu de répondre aux problèmes structurels de coûts et de fraudes.",
+   "citation": "À un secteur qui a besoin de puissance publique, vous offrez l'autorégulation. Collègues, ce texte a été écrit avec le syndicat de la profession.",
+   "acteur": "PA817211",
+   "nom": "M. René Pilato",
+   "qualite": "",
+   "syceron": [
+    "4246440",
+    "4246448"
+   ]
+  },
+  {
+   "resume": "Les rapports démontrent que les ordres de santé existants échouent à contrôler efficacement les liens d'intérêts et la gestion.",
+   "citation": "En effet, l'ordre contrôlera les liens d'intérêt. Or, selon l'Inspection générale des finances, c'est précisément sur ce point que les ordres existants échouent.",
+   "acteur": "PA817211",
+   "nom": "M. René Pilato",
+   "qualite": "",
+   "syceron": [
+    "4246440",
+    "4246448"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-04T05:35:59+00:00",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "derniere_tentative": "2026-12-04T05:35:59+00:00"
 }

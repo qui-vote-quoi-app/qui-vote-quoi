@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N54448",
+ "texte": "PIONANR5L17B2895",
+ "tentatives": 1,
+ "longueur": 977,
+ "statut": "publie",
+ "resume": "Le texte institue un comité de personnalités qualifiées chargé de déterminer le préjudice et les conditions de réparation de la traite négrière et de l'esclavage. Il crée un second comité pour évaluer les sommes dues à Haïti concernant la rançon de 1825 et étudier les modalités de leur restitution. Enfin, il prévoit une compensation financière pour l'État.",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-04T05:43+00:00"
+}

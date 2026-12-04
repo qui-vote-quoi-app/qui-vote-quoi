@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L16N47217",
+ "texte": "PIONANR5L17B0162",
+ "tentatives": 1,
+ "longueur": 9677,
+ "statut": "publie",
+ "resume": "Le texte modifie les règles de reconnaissance et d'indemnisation des catastrophes naturelles liées au retrait-gonflement des argiles. Il impose la motivation détaillée des refus, fixe des critères de sécheresse fondés sur l'humidité des sols et instaure une présomption de causalité en cas d'arrêté. Il prévoit la prise en charge par l'assureur de l'expertise, de l'étude de sol et de la contre-expertise d'assuré, encadre le statut des experts et crée des labels spécialisés. Il autorise aussi l'utilisation de l'indemnité pour reconstruire ailleurs si le bâti est inhabitable.",
+ "modele": "gemini:gemini-flash-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-04T05:40+00:00"
+}

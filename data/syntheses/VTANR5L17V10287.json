@@ -1,0 +1,38 @@
+{
+ "uid": "VTANR5L17V10287",
+ "num": 10287,
+ "statut": "publiee",
+ "cree_le": "2026-12-04T05:22:37+00:00",
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N086",
+ "seance_jour": "jeudi 03 décembre 2026",
+ "contexte": "L'Assemblée nationale examine en première lecture une proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage. Ce texte aborde la question historique de l'indemnisation passée des colons et des propriétaires d'esclaves, ainsi que la nécessité de regarder en face cette histoire et ses conséquences contemporaines dans les territoires ultramarins.",
+ "pour": [
+  {
+   "resume": "Ce texte permet de regarder l'histoire en face et de se baser sur le travail de chercheurs pour enfin savoir et agir.",
+   "citation": "Ce texte nous invite à regarder notre histoire en face, comme l'avaient fait Christiane Taubira et le Comité marche du 23 mai 1998 (CM98). Avec le comité de chercheurs, nous allons enfin savoir. Puis il faudra agir.",
+   "acteur": "PA643143",
+   "nom": "M. Christian Baptiste",
+   "qualite": "",
+   "syceron": [
+    "4247933"
+   ]
+  },
+  {
+   "resume": "L'adoption de cette proposition de loi est nécessaire pour faire suite aux combats historiques des personnalités et figures de la lutte contre l'esclavage.",
+   "citation": "Je suis fier, nous sommes fiers, en tant que descendants de ceux qui ont été réduits en esclavage, de prendre la suite de Jean-Baptiste Belley.",
+   "acteur": "PA643143",
+   "nom": "M. Christian Baptiste",
+   "qualite": "",
+   "syceron": [
+    "4247933"
+   ]
+  }
+ ],
+ "contre": [],
+ "ecartes": [],
+ "genere_le": "2026-12-04T05:26:27+00:00",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "derniere_tentative": "2026-12-04T05:26:27+00:00"
+}

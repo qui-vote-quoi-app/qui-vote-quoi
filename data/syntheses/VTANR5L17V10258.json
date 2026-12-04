@@ -1,8 +1,59 @@
 {
  "uid": "VTANR5L17V10258",
  "num": 10258,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-02T00:29:38+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N083",
+ "seance_jour": "mardi 01 décembre 2026",
+ "contexte": "L'Assemblée nationale examine une proposition de loi visant à interdire la cession d'animaux de compagnie lors des foires, salons et autres manifestations. Cette mesure fait suite à l'interdiction de leur vente en animalerie afin de mieux encadrer le commerce des animaux domestiques et lutter contre les abandons.",
+ "pour": [
+  {
+   "resume": "Ces rassemblements exposent de jeunes animaux à des conditions inadaptées et stressantes qui nuisent à leur bien-être.",
+   "citation": "Ces manifestations peuvent réunir dans un même espace de nombreux animaux, dans des conditions bruyantes, stressantes et parfois inadaptées à de très jeunes chiots ou chatons.",
+   "acteur": "PA793592",
+   "nom": "Mme Géraldine Grangier",
+   "qualite": "",
+   "syceron": [
+    "4246208"
+   ]
+  },
+  {
+   "resume": "L'interdiction permet d'instaurer une règle nationale claire et de mettre fin à la marchandisation des animaux de compagnie.",
+   "citation": "Dorénavant, un cadre légal national met un terme à ces pratiques commerciales. Ce premier signal est modeste, mais utile : non, les animaux de compagnie ne sont pas des objets de consommation",
+   "acteur": "PA841845",
+   "nom": "M. Arnaud Saint-Martin",
+   "qualite": "",
+   "syceron": [
+    "4246222"
+   ]
+  },
+  {
+   "resume": "Le texte vise à responsabiliser les acquéreurs et à valoriser les éleveurs vertueux en limitant les logiques purement marchandes.",
+   "citation": "La proposition de loi repose sur une idée simple : on ne doit pas pouvoir acheter un animal comme on achète un bien de consommation, une télévision ou un canapé.",
+   "acteur": "PA841295",
+   "nom": "M. Pierrick Courbon",
+   "qualite": "",
+   "syceron": [
+    "4246235"
+   ]
+  },
+  {
+   "resume": "Mettre fin aux achats compulsifs lors de ces événements contribue à réduire les abandons ultérieurs d'animaux.",
+   "citation": "Ce soir, mon groupe est fier de voter, pour Plume et pour tous les animaux abandonnés, ce texte contre l'achat compulsif dans les salons.",
+   "acteur": "PA794118",
+   "nom": "M. Antoine Vermorel",
+   "qualite": "",
+   "syceron": [
+    "4246315",
+    "4246317"
+   ]
+  }
+ ],
+ "contre": [],
+ "ecartes": [],
+ "genere_le": "2026-12-04T05:37:01+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-04T05:37:01+00:00"
 }

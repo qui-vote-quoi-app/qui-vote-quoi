@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N55142",
+ "texte": "PIONANR5L17B3373",
+ "tentatives": 1,
+ "longueur": 6681,
+ "statut": "publie",
+ "resume": "Le texte oblige les commerces de détail alimentaire de plus de 400 mètres carrés appartenant à un réseau d'au moins cinq enseignes à proposer de manière permanente un panier de denrées alimentaires favorables à la santé à prix coûtant. Ce panier doit comporter un nombre minimal de références issues de recommandations nutritionnelles et d'une proportion de produits biologiques, clairement identifiées en magasin et en ligne. Le texte interdit de reporter le coût de ce dispositif sur les producteurs agricoles et sanctionne les manquements par une amende administrative.",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-04T05:39+00:00"
+}

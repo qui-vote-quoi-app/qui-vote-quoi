@@ -1,0 +1,63 @@
+{
+ "uid": "VTANR5L17V10286",
+ "num": 10286,
+ "statut": "publiee",
+ "cree_le": "2026-12-04T05:22:37+00:00",
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N086",
+ "seance_jour": "jeudi 03 décembre 2026",
+ "contexte": "L'Assemblée nationale examine une proposition de résolution visant à inciter le gouvernement à reconnaître l'origine professionnelle du cancer du sein. Ce texte invite à intégrer cette pathologie dans les tableaux des maladies professionnelles, à combler le retard de la recherche sur la santé des femmes au travail et à renforcer les dispositifs de prévention.",
+ "pour": [
+  {
+   "resume": "L'inscription du cancer du sein dans un tableau des maladies professionnelles permettrait de dispenser les femmes de procédures de preuve longues et complexes.",
+   "citation": "Or c'est précisément ce tableau qui permet de bénéficier d'une présomption de maladie d'origine professionnelle et dispense la salariée de prouver le lien entre son travail et sa maladie.",
+   "acteur": "PA795762",
+   "nom": "M. Elie Califer",
+   "qualite": "",
+   "syceron": [
+    "4247771"
+   ]
+  },
+  {
+   "resume": "Des facteurs professionnels reconnus, tels que le travail de nuit prolongé ou l'exposition à des rayonnements et substances toxiques, augmentent les risques de développer la maladie.",
+   "citation": "le travail de nuit pour les métiers de la santé, du nettoyage et de l'hôtellerie - travail de nuit qui, à lui seul, augmente de 30 % le risque de développer la maladie.",
+   "acteur": "PA720892",
+   "nom": "Mme Mathilde Panot",
+   "qualite": "",
+   "syceron": [
+    "4247757",
+    "4247759",
+    "4247762",
+    "4247768"
+   ]
+  },
+  {
+   "resume": "Un tableau national harmoniserait les règles et mettrait fin à l'engorgement judiciaire et aux inégalités territoriales actuelles.",
+   "citation": "La reconnaissance au cas par cas engorge les comités et les tribunaux. Elle crée des inégalités entre les territoires. Un tableau, avec des critères clairs de durée et d'exposition, sécurise tout le monde.",
+   "acteur": "PA722390",
+   "nom": "Mme Josiane Corneloup",
+   "qualite": "",
+   "syceron": [
+    "4247941"
+   ]
+  },
+  {
+   "resume": "La recherche scientifique présente un retard historique important concernant les risques de cancers professionnels subis spécifiquement par les femmes.",
+   "citation": "Notre système de reconnaissance des maladies professionnelles s'est historiquement construit autour des risques inhérents aux activités industrielles, dans des métiers essentiellement masculins.",
+   "acteur": "PA722374",
+   "nom": "M. Cyrille Isaac-Sibille",
+   "qualite": "",
+   "syceron": [
+    "4247955",
+    "4247963",
+    "4247969"
+   ]
+  }
+ ],
+ "contre": [],
+ "ecartes": [],
+ "genere_le": "2026-12-04T05:29:33+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-04T05:29:33+00:00"
+}

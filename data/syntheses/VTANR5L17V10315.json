@@ -1,0 +1,80 @@
+{
+ "uid": "VTANR5L17V10315",
+ "num": 10315,
+ "statut": "publiee",
+ "cree_le": "2026-12-04T05:22:37+00:00",
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N087",
+ "seance_jour": "jeudi 03 décembre 2026",
+ "contexte": "L'Assemblée nationale se prononce sur l'ensemble d'une proposition de loi visant à créer un panier de denrées alimentaires saines vendues à prix coûtant dans les magasins de la grande distribution. Le texte a pour objet de concilier la protection du pouvoir d'achat des ménages et l'accès à une alimentation de qualité.",
+ "pour": [
+  {
+   "resume": "La mesure renforce le pouvoir d'achat et répond à un enjeu de justice sociale et de santé publique face aux marges excessives de la grande distribution sur certains produits de qualité.",
+   "citation": "Ce texte relève de la justice sociale et de la santé publique, face à une grande distribution qui réalise des marges plus élevées sur les produits bio, par exemple.",
+   "acteur": "PA794082",
+   "nom": "Mme Mathilde Hignet",
+   "qualite": "",
+   "syceron": [
+    "4248822",
+    "4248827"
+   ]
+  },
+  {
+   "resume": "Le dispositif prévoit des garanties pour préserver le revenu des agriculteurs et éviter qu'ils ne soient pénalisés par la baisse des prix.",
+   "citation": "Il a été dit à de nombreuses reprises que le texte fragiliserait le revenu des agriculteurs. Or il comporte aussi des garanties pour ne pas les pénaliser.",
+   "acteur": "PA794082",
+   "nom": "Mme Mathilde Hignet",
+   "qualite": "",
+   "syceron": [
+    "4248822",
+    "4248827"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "La baisse imposée sur ces produits risque d'être compensée par des hausses de prix sur d'autres références, annulant ainsi le gain financier pour le panier global des ménages.",
+   "citation": "Ceux-ci seront donc reportés sur d'autres produits et c'est bien le consommateur final qui les paiera, la marge globale restante de la grande distribution demeurant la même.",
+   "acteur": "PA794798",
+   "nom": "Mme Françoise Buffet",
+   "qualite": "",
+   "syceron": [
+    "4248816"
+   ]
+  },
+  {
+   "resume": "La mesure risque de relancer la guerre des prix dans la distribution et de fragiliser les équilibres issus des lois protégeant la rémunération des agriculteurs.",
+   "citation": "Alors que nous nous sommes efforcés de sortir de la logique de guerre des prix dans la grande distribution, vous prenez le risque d'en réintroduire les mécanismes.",
+   "acteur": "PA642725",
+   "nom": "M. Eric Liégeon",
+   "qualite": "",
+   "syceron": [
+    "4248831",
+    "4249099",
+    "4249100"
+   ]
+  },
+  {
+   "resume": "Le dispositif instaure un contrôle durable et direct des prix alors que la liberté tarifaire constitue le principe fondamental hors période de crise.",
+   "citation": "D'abord, ce texte crée un encadrement permanent des prix alors que, depuis quarante ans, la liberté des prix est la règle et leur encadrement l'exception, réservée aux temps de crise.",
+   "acteur": "PA794262",
+   "nom": "Mme Patricia Maussion",
+   "qualite": "",
+   "syceron": [
+    "4249104",
+    "4249105",
+    "4249106",
+    "4249107",
+    "4249108",
+    "4249109"
+   ]
+  }
+ ],
+ "ecartes": [
+  "Argument contre n°2 : la citation ne figure pas mot pour mot dans P2."
+ ],
+ "genere_le": "2026-12-04T05:23:41+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-04T05:23:41+00:00"
+}

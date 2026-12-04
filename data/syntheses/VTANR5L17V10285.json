@@ -1,8 +1,84 @@
 {
  "uid": "VTANR5L17V10285",
  "num": 10285,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-03T04:00:34+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N085",
+ "seance_jour": "mercredi 02 décembre 2026",
+ "contexte": "Le vote porte sur l'ensemble d'une proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies (DPI-A) pour les personnes engagées dans une démarche de procréation médicalement assistée. Cet examen permet de détecter les anomalies chromosomiques des embryons avant leur transfert in utero.",
+ "pour": [
+  {
+   "resume": "Le DPI-A permet de réduire le nombre d'échecs de transfert d'embryons, le risque de fausses couches et d'avortements thérapeutiques, tout en soulageant la souffrance des personnes en parcours de PMA.",
+   "citation": "Le DPI-A ne constitue pas une réponse à toutes les difficultés, mais il peut, dans certaines situations médicales, réduire le nombre de transferts embryonnaires infructueux, le risque de fausse couche et le temps nécessaire pour mener une grossesse à terme.",
+   "acteur": "PA841091",
+   "nom": "M. Arnaud Simion",
+   "qualite": "",
+   "syceron": [
+    "4248442"
+   ]
+  },
+  {
+   "resume": "L'autorisation de cette pratique garantit l'égalité d'accès aux soins pour éviter que seuls les couples ayant des moyens financiers suffisants partent en bénéficier à l'étranger.",
+   "citation": "Des femmes et des couples français se rendent en Espagne ou ailleurs en Europe pour en bénéficier - mais combien peuvent se le permettre ? Combien doivent y renoncer faute de moyens financiers ?",
+   "acteur": "PA841091",
+   "nom": "M. Arnaud Simion",
+   "qualite": "",
+   "syceron": [
+    "4248442"
+   ]
+  },
+  {
+   "resume": "Le dispositif cible des anomalies génétiques non viables et vise à épargner des épreuves difficiles sans constituer une sélection des enfants.",
+   "citation": "Le DPI-A permet justement de repérer, parmi les embryons déjà conçus, ceux qui portent une anomalie chromosomique, le plus souvent incompatible avec la vie. Il s'agit d'épargner des épreuves inutiles, pas de choisir un enfant.",
+   "acteur": "PA793556",
+   "nom": "Mme Sabine Gervais",
+   "qualite": "",
+   "syceron": [
+    "4248452"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Une modification aussi importante touchant à l'embryon et à l'éthique devrait s'inscrire dans le cadre plus large et coordonné de la révision des lois de bioéthique plutôt que dans une loi isolée.",
+   "citation": "nous sommes un certain nombre à considérer que ce sujet, qui relève des lois de bioéthique, ne devrait pas être traité de manière isolée au travers d'une proposition de loi.",
+   "acteur": "PA608416",
+   "nom": "M. Patrick Hetzel",
+   "qualite": "",
+   "syceron": [
+    "4248448"
+   ]
+  },
+  {
+   "resume": "L'adoption de la mesure sans avis formel du Comité consultatif national d'éthique ni étude d'impact globale est prématurée.",
+   "citation": "Adopter aujourd'hui le DPI-A hors de ce cadre revient à trancher une question éthique majeure sans avoir entendu le Conseil consultatif national d'éthique ni procédé à une étude d'impact globale",
+   "acteur": "PA608416",
+   "nom": "M. Patrick Hetzel",
+   "qualite": "",
+   "syceron": [
+    "4248448"
+   ]
+  },
+  {
+   "resume": "La sélection embryonnaire risque d'envoyer un signal négatif et blessant aux personnes vivant avec un handicap congénital.",
+   "citation": "notamment celle que la sélection embryonnaire devienne une fuite vers d'autres procédés susceptibles de heurter profondément nombre de personnes, handicapées de naissance, qui ont quelque chose en plus plutôt que quelque chose en moins.",
+   "acteur": "PA794434",
+   "nom": "M. Christophe Bentz",
+   "qualite": "",
+   "syceron": [
+    "4248459",
+    "4247446",
+    "4247451",
+    "4247453",
+    "4247455",
+    "4247457"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-04T05:30:47+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-04T05:30:47+00:00"
 }
