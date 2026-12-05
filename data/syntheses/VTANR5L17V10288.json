@@ -1,8 +1,91 @@
 {
  "uid": "VTANR5L17V10288",
  "num": 10288,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-04T05:22:37+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N086",
+ "seance_jour": "jeudi 03 décembre 2026",
+ "contexte": "L'Assemblée nationale se prononce en deuxième lecture sur l'ensemble d'une proposition de loi relative à l'indemnisation des dégâts causés aux biens immobiliers par le retrait-gonflement des sols argileux. Le texte vise à modifier les règles applicables lors de ces sinistres, notamment en matière de reconnaissance de catastrophe naturelle, de recours aux expertises et d'établissement des responsabilités entre assurés et compagnies d'assurance.",
+ "pour": [
+  {
+   "resume": "Le texte rétablit un équilibre en faveur des sinistrés en présumant le lien entre l'aléa climatique et les dégâts constatés sur les habitations.",
+   "citation": "Face à ce constat, la force de la proposition de loi est d'inverser la charge de la preuve. Concrètement, lorsqu'un arrêté de catastrophe naturelle sera pris pour sécheresse et réhydratation, tout dommage constaté dans le périmètre concerné sera présumé causé par le retrait-gonflement des argiles.",
+   "acteur": "PA793174",
+   "nom": "M. Yannick Monnet",
+   "qualite": "",
+   "syceron": [
+    "4248879"
+   ]
+  },
+  {
+   "resume": "La prise en charge de la contre-expertise par l'assureur garantit un recours effectif et évite aux propriétaires de renoncer à leurs droits par manque de moyens.",
+   "citation": "la seconde met à la charge de l'assureur les frais de contre-expertise - un propriétaire peut actuellement contester les conclusions de l'expert mandaté par son assureur, mais il doit financer lui-même le second avis et cette dépense peut suffire à le faire renoncer.",
+   "acteur": "PA840135",
+   "nom": "M. Alexandre Dufosset",
+   "qualite": "",
+   "syceron": [
+    "4248904"
+   ]
+  },
+  {
+   "resume": "Le texte permet d'indemniser l'aggravation de fissures existantes, ce qui offre une réponse concrète aux sinistrés dont le bâti se détériore dans le temps.",
+   "citation": "Autre disposition majeure pour les sinistrés : l'aggravation d'une fissure pendant la période concernée pourra ouvrir droit à indemnisation, même si des microfissures étaient apparues auparavant.",
+   "acteur": "PA840135",
+   "nom": "M. Alexandre Dufosset",
+   "qualite": "",
+   "syceron": [
+    "4248904"
+   ]
+  },
+  {
+   "resume": "La mesure autorisant l'usage de l'indemnité pour racheter un logement protège la liberté des sinistrés dont la maison est rendue inhabitable.",
+   "citation": "À ce titre, nous sommes favorables à ce qu'ils puissent utiliser leur indemnité pour acquérir un autre logement lorsque le leur est devenu inhabitable.",
+   "acteur": "PA840773",
+   "nom": "M. Olivier Fayssat",
+   "qualite": "",
+   "syceron": [
+    "4248890"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le surcoût financier important lié aux mesures risque d'être répercuté sur le pouvoir d'achat des assurés par une hausse des cotisations.",
+   "citation": "Reste la question centrale posée par ce texte : son financement, dont une grande partie, hélas, sera répercutée par les assureurs sur nos compatriotes. En 2024, la Caisse centrale de réassurance estimait qu'il entraînerait un surcoût compris entre 800 millions et 1 milliard d'euros par an.",
+   "acteur": "PA840979",
+   "nom": "M. Corentin Le Fur",
+   "qualite": "",
+   "syceron": [
+    "4249736"
+   ]
+  },
+  {
+   "resume": "L'alourdissement des contraintes et des règles procédurales imposées aux experts fait craindre un allongement significatif de la durée des dossiers.",
+   "citation": "la Caisse centrale de réassurance estimait le surcoût à environ 1 milliard d'euros par an et elle craignait que le délai moyen d'expertise passe d'un à trois ans.",
+   "acteur": "PA719472",
+   "nom": "M. Jean-René Cazeneuve",
+   "qualite": "",
+   "syceron": [
+    "4248916"
+   ]
+  },
+  {
+   "resume": "Figer l'ensemble des critères d'éligibilité dans la loi risque d'entraîner une rigidification excessive par rapport au recours aux arrêtés réglementaires.",
+   "citation": "Ces critères d'éligibilité sont pertinents et la plupart se retrouvent déjà dans les arrêtés ; comme je l'ai dit lors de mon intervention liminaire, je suis très réservé quant à leur inscription dans un texte législatif, qui va les rigidifier.",
+   "acteur": "PA721134",
+   "nom": "M. Roland Lescure",
+   "qualite": "ministre",
+   "syceron": [
+    "4249754",
+    "4249879",
+    "4249885"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-05T13:34:07+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-05T13:34:07+00:00"
 }

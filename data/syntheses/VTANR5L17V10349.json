@@ -1,0 +1,58 @@
+{
+ "uid": "VTANR5L17V10349",
+ "num": 10349,
+ "statut": "publiee",
+ "cree_le": "2026-12-05T13:30:11+00:00",
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N089",
+ "seance_jour": "vendredi 04 décembre 2026",
+ "contexte": "Le vote porte sur l'ensemble d'une proposition de loi visant à réformer la loi Bardoux du 9 février 1895 relative aux fraudes artistiques. Le texte entend moderniser la répression des falsifications et des tromperies dans le marché de l'art, élargir le champ des infractions et renforcer les sanctions.",
+ "pour": [
+  {
+   "resume": "La législation de 1895 est devenue obsolète face à la sophistication des fraudes modernes, aux ventes en ligne et au trafic international.",
+   "citation": "Plus d'un siècle après son adoption, elle ne permet plus d'appréhender la diversité des fraudes qui affectent le monde de l'art. Les pratiques de falsification et les circuits de commercialisation se sont complexifiés.",
+   "acteur": "PA840175",
+   "nom": "Mme Dorine Bregman",
+   "qualite": "",
+   "syceron": [
+    "4249983"
+   ]
+  },
+  {
+   "resume": "Le texte protège l'œuvre elle-même, la crédibilité des institutions muséales et les finances publiques contre les réseaux criminels de faussaires.",
+   "citation": "La fraude artistique, c'est une perte d'argent public, mais c'est aussi une atteinte à la crédibilité de nos musées et à la confiance du public dans son propre patrimoine.",
+   "acteur": "PA721210",
+   "nom": "M. Alexis Corbière",
+   "qualite": "",
+   "syceron": [
+    "4249992"
+   ]
+  },
+  {
+   "resume": "La réforme élargit les infractions au-delà de la seule fausse signature, alourdit les peines et renforce l'action en justice des fondations d'artistes.",
+   "citation": "Il sanctionne le faussaire, mais aussi celui qui ment sur l'auteur, sur la date ou sur la provenance d'une œuvre, y compris en dehors de toute vente.",
+   "acteur": "PA719640",
+   "nom": "Mme Sophie Mette",
+   "qualite": "",
+   "syceron": [
+    "4250001"
+   ]
+  },
+  {
+   "resume": "Le dispositif préserve la liberté de création et le travail artistique légitime en exigeant la démonstration d'une intention de tromper.",
+   "citation": "Elle a précisé que seule l'intention de tromper est punissable pour ne pas fragiliser les professionnels de bonne foi.",
+   "acteur": "PA795954",
+   "nom": "Mme Catherine Ibled",
+   "qualite": "",
+   "syceron": [
+    "4250203"
+   ]
+  }
+ ],
+ "contre": [],
+ "ecartes": [],
+ "genere_le": "2026-12-05T13:33:02+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-05T13:33:02+00:00"
+}

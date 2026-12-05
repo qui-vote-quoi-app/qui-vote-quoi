@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e6ff35-661d22fddc03f\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d20776-661c4df7728c6\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b08bda-661d3b6e3bc83\""
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e6ff35-661e1440f8fed\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d22641-661d8fd4ed2c1\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b08aeb-661ddc56273c8\""
  },
- "dernier_num": 10348,
+ "dernier_num": 10362,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -693,10 +693,12 @@
   "xml/compteRendu/CRSANR5L17S2027O1N084.xml": "RUANR5L17S2027IDS31106",
   "xml/compteRendu/CRSANR5L17S2027O1N083.xml": "RUANR5L17S2027IDS31105",
   "xml/compteRendu/CRSANR5L17S2027O1N085.xml": "RUANR5L17S2027IDS31107",
-  "xml/compteRendu/CRSANR5L17S2027O1N086.xml": "RUANR5L17S2027IDS31101"
+  "xml/compteRendu/CRSANR5L17S2027O1N086.xml": "RUANR5L17S2027IDS31101",
+  "xml/compteRendu/CRSANR5L17S2027O1N088.xml": "RUANR5L17S2027IDS31103",
+  "xml/compteRendu/CRSANR5L17S2027O1N089.xml": "RUANR5L17S2027IDS31138"
  },
- "derniere_execution": "2026-12-04T21:13:59+00:00",
- "dernier_quotidien": "2026-12-04T05:44:31+00:00",
+ "derniere_execution": "2026-12-05T13:34:15+00:00",
+ "dernier_quotidien": "2026-12-05T13:34:15+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -817,14 +819,27 @@
   "10288": {
    "id": 37,
    "legende": "✅ <b>Mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie les règles de reconnaissance et d'indemnisation des catastrophes naturelles liées au retrait-gonflement des argiles. Il impose la motivation détaillée des refus, fixe des critères de sécheresse fondés sur l'humidité des sols et instaure une présomption de causalité en cas d'arrêté. Il prévoit la prise en charge par l'assureur de l'expertise, de l'étude de sol et de la contre-expertise d'assuré, encadre le statut des experts et crée des labels spécialisés. Il autorise aussi l'utilisation de l'indemn</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n\n#Finances",
-   "dossier": "DLR5L16N47217"
+   "dossier": "DLR5L16N47217",
+   "debat": true
   },
   "10315": {
    "id": 38,
    "legende": "✅ <b>Garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte oblige les commerces de détail alimentaire de plus de 400 mètres carrés appartenant à un réseau d'au moins cinq enseignes à proposer de manière permanente un panier de denrées alimentaires favorables à la santé à prix coûtant. Ce panier doit comporter un nombre minimal de références issues de recommandations nutritionnelles et d'une proportion de produits biologiques, clairement identifiées en magasin et en ligne. Le texte interdit de reporter le coût de ce dispositif sur les producteurs agricoles et sanct</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 LFI-NFP · SOC · ECOS · LIOT · GDR · NI\n🟥 EPR · DR · DEM · HOR · UDR\n⬜ RN\n\n#AffairesEconomiques",
    "dossier": "DLR5L17N55142",
    "debat": true
+  },
+  "10349": {
+   "id": 40,
+   "legende": "✅ <b>Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte crée un cadre spécifique dans le code du patrimoine pour réprimer les fraudes en matière artistique. Il punit la réalisation, la modification ou la diffusion d'œuvres d'art ou d'objets de collection trompeurs, ainsi que les tromperies sur leur provenance, prévoyant des peines d'emprisonnement et d'amende modulées selon la gravité et les circonstances des infractions. Enfin, il prévoit des peines complémentaires pour les personnes physiques et morales, autorise la confiscation ou la destruction des faux et </blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n⬜ LFI-NFP\n\n#AffairesCulturellesEducation",
+   "dossier": "DLR5L16N46821",
+   "debat": true
+  },
+  "10362": {
+   "id": 41,
+   "legende": "✅ <b>Reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte crée un plan national d’adaptation au changement climatique révisé tous les cinq ans et définit une trajectoire de référence jusqu’en 2100 pour l’aménagement du territoire. Il modifie les règles d'assurance en limitant la résiliation de contrat après une indemnisation pour catastrophe naturelle et permet le dépassement de la valeur de la chose assurée pour financer des travaux de reconstruction. Enfin, il autorise les entreprises d’assurance à fixer librement le taux de prime additionnelle pour les résiden</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · DEM · HOR · LIOT · GDR · UDR · NI\n🟥 LFI-NFP\n⬜ ECOS\n\n#DeveloppementDurable",
+   "dossier": "DLR5L17N53067",
+   "debat": true
   }
  },
- "canal_maj": "2026-12-04"
+ "canal_maj": "2026-12-05"
 }

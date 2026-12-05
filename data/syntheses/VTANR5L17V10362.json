@@ -1,0 +1,101 @@
+{
+ "uid": "VTANR5L17V10362",
+ "num": 10362,
+ "statut": "publiee",
+ "cree_le": "2026-12-05T13:30:11+00:00",
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N089",
+ "seance_jour": "vendredi 04 décembre 2026",
+ "contexte": "Cette proposition de loi, examinée en deuxième lecture, vise à inscrire formellement dans le droit national la politique d'adaptation au changement climatique. Elle prévoit notamment l'intégration d'objectifs climatiques dans le code de l'environnement, l'évolution du principe d'indemnisation vers des reconstructions plus résilientes après sinistre et l'adaptation du régime d'assurance des catastrophes naturelles face à la hausse des risques.",
+ "pour": [
+  {
+   "resume": "Le texte permet d'abandonner la réparation à l'identique au profit de reconstructions adaptées aux risques climatiques futurs et offre la possibilité de reconstruire sur d'autres terrains si nécessaire.",
+   "citation": "il permet une réparation résiliente, plutôt que de s'obstiner à réparer à l'identique ; il offre également la possibilité de reconstruire ailleurs, lorsque le lieu du sinistre n'est manifestement plus pertinent.",
+   "acteur": "PA841507",
+   "nom": "M. Nicolas Bonnet",
+   "qualite": "",
+   "syceron": [
+    "4250682"
+   ]
+  },
+  {
+   "resume": "La proposition de loi pose la première pierre indispensable pour inscrire la planification et l'adaptation au réchauffement climatique dans la législation nationale.",
+   "citation": "Il s'agit du premier texte de l'histoire de la République tendant à inscrire dans la loi la nécessaire adaptation au changement climatique.",
+   "acteur": "PA842195",
+   "nom": "M. Romain Eskenazi",
+   "qualite": "",
+   "syceron": [
+    "4250699",
+    "4250712"
+   ]
+  },
+  {
+   "resume": "Le dispositif renforce la probité du système d'indemnisation en imposant l'impartialité des experts et en instaurant un mécanisme de contrôle pour éviter les transferts abusifs de risques vers le réassureur public.",
+   "citation": "À ce titre, je salue l'obligation d'indépendance et d'impartialité des experts prévue à l'article 3 du texte.",
+   "acteur": "PA841507",
+   "nom": "M. Nicolas Bonnet",
+   "qualite": "",
+   "syceron": [
+    "4250682"
+   ]
+  },
+  {
+   "resume": "Une adoption du texte en l'état est urgente afin d'apporter immédiatement des solutions concrètes aux sinistrés et d'éviter un report des réformes à une législature ultérieure.",
+   "citation": "Une telle loi est pourtant essentielle pour les collectivités comme pour les sinistrés, qui attendent une évolution législative pour pouvoir reconstruire leur vie.",
+   "acteur": "PA842195",
+   "nom": "M. Romain Eskenazi",
+   "qualite": "",
+   "syceron": [
+    "4250699",
+    "4250712"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le texte affaiblit le principe de solidarité nationale du régime d'indemnisation des catastrophes naturelles en ouvrant la voie à une différenciation des surprimes et à un transfert de risques vers les marchés financiers.",
+   "citation": "Ces mesures ouvrent la voie à une remise en cause de la mutualisation, qui fait toute la force du régime Cat nat",
+   "acteur": "PA794786",
+   "nom": "M. Emmanuel Fernandes",
+   "qualite": "",
+   "syceron": [
+    "4250497"
+   ]
+  },
+  {
+   "resume": "La suppression de l'obligation d'intégrer la trajectoire climatique de référence dans les documents d'urbanisme locaux prive les collectivités d'un levier essentiel d'aménagement.",
+   "citation": "Elle a notamment supprimé l'inscription de la trajectoire de référence dans les plans locaux d'urbanisme, pourtant essentielle pour intégrer les risques climatiques dans les choix d'aménagement du territoire.",
+   "acteur": "PA794786",
+   "nom": "M. Emmanuel Fernandes",
+   "qualite": "",
+   "syceron": [
+    "4250497"
+   ]
+  },
+  {
+   "resume": "L'abandon de la surcotisation sur les résidences secondaires et les biens de très grande valeur empêche une contribution financière plus équitable selon le niveau de patrimoine.",
+   "citation": "Dans ce contexte, nous regrettons particulièrement la suppression de la contribution supplémentaire qui devait faire davantage contribuer les propriétaires de résidences secondaires et les détenteurs de biens professionnels de grande valeur",
+   "acteur": "PA794786",
+   "nom": "M. Emmanuel Fernandes",
+   "qualite": "",
+   "syceron": [
+    "4250497"
+   ]
+  },
+  {
+   "resume": "La réforme fait peser le coût financier de l'adaptation et des destructions environnementales sur les ménages les plus modestes sans garantir une réelle justice sociale.",
+   "citation": "Nous refusons que les plus modestes paient le prix du désastre écologique créé par les plus riches",
+   "acteur": "PA793532",
+   "nom": "Mme Murielle Lepvraud",
+   "qualite": "",
+   "syceron": [
+    "4250968"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-05T13:31:46+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-05T13:31:46+00:00"
+}
