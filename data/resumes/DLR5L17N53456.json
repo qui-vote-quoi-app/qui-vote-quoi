@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N53456",
+ "texte": "PIONANR5L17B2454",
+ "tentatives": 1,
+ "longueur": 19557,
+ "statut": "publie",
+ "resume": "Le texte modifie les règles relatives à la création et au fonctionnement des communes nouvelles. Il permet notamment au représentant de l'État dans le département de prendre l'initiative d'une telle création sous certaines conditions et simplifie les procédures de modification de leurs limites territoriales. Il adapte en outre des dispositions financières, électorales et relatives à la composition des conseils municipaux.",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-08T15:44+00:00"
+}

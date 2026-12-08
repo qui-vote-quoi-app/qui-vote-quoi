@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e6ff35-662097d67a9f4\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d23b25-662013a1ca53c\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b08b9f-662095bba3c1c\""
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e7aeec-6621d9bc41f0a\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d24e8f-6621556e6158d\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b0c390-6621d79b5fb47\""
  },
- "dernier_num": 10362,
+ "dernier_num": 10381,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -695,10 +695,11 @@
   "xml/compteRendu/CRSANR5L17S2027O1N085.xml": "RUANR5L17S2027IDS31107",
   "xml/compteRendu/CRSANR5L17S2027O1N086.xml": "RUANR5L17S2027IDS31101",
   "xml/compteRendu/CRSANR5L17S2027O1N088.xml": "RUANR5L17S2027IDS31103",
-  "xml/compteRendu/CRSANR5L17S2027O1N089.xml": "RUANR5L17S2027IDS31138"
+  "xml/compteRendu/CRSANR5L17S2027O1N089.xml": "RUANR5L17S2027IDS31138",
+  "xml/compteRendu/CRSANR5L17S2027O1N090.xml": "RUANR5L17S2027IDS31110"
  },
- "derniere_execution": "2026-12-08T02:33:12+00:00",
- "dernier_quotidien": "2026-12-07T15:46:06+00:00",
+ "derniere_execution": "2026-12-08T15:44:35+00:00",
+ "dernier_quotidien": "2026-12-08T15:44:35+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -839,6 +840,16 @@
    "legende": "✅ <b>Reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte crée un plan national d’adaptation au changement climatique révisé tous les cinq ans et définit une trajectoire de référence jusqu’en 2100 pour l’aménagement du territoire. Il modifie les règles d'assurance en limitant la résiliation de contrat après une indemnisation pour catastrophe naturelle et permet le dépassement de la valeur de la chose assurée pour financer des travaux de reconstruction. Enfin, il autorise les entreprises d’assurance à fixer librement le taux de prime additionnelle pour les résiden</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · DEM · HOR · LIOT · GDR · UDR · NI\n🟥 LFI-NFP\n⬜ ECOS\n\n#DeveloppementDurable",
    "dossier": "DLR5L17N53067",
    "debat": true
+  },
+  "10363": {
+   "id": 43,
+   "legende": "✅ <b>Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'e</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie le code de procédure pénale et le code pénal pour renforcer la gestion, la saisie et la confiscation des avoirs criminels. Il permet la destruction de biens saisis de faible valeur, organise la vente anticipée de certains crypto-actifs et encadre l'exécution provisoire des décisions de restitution. De plus, il introduit une procédure de notification par voie électronique et de publication en ligne pour l'exécution de peines de confiscation visant des personnes introuvables, et crée une enquête post</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · DR · DEM · HOR · LIOT · UDR · NI\n🟥 LFI-NFP\n⬜ SOC · ECOS · GDR\n\n#Lois",
+   "dossier": "DLR5L17N53159"
+  },
+  "10381": {
+   "id": 44,
+   "legende": "✅ <b>Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie les règles relatives à la création et au fonctionnement des communes nouvelles. Il permet notamment au représentant de l'État dans le département de prendre l'initiative d'une telle création sous certaines conditions et simplifie les procédures de modification de leurs limites territoriales. Il adapte en outre des dispositions financières, électorales et relatives à la composition des conseils municipaux.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n🟥 LFI-NFP\n\n#Lois",
+   "dossier": "DLR5L17N53456"
   }
  },
  "canal_maj": "2026-12-08"
