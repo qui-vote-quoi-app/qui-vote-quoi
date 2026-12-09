@@ -1,8 +1,101 @@
 {
  "uid": "VTANR5L17V10381",
  "num": 10381,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-08T15:41:48+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N090",
+ "seance_jour": "lundi 07 décembre 2026",
+ "contexte": "Le texte examiné est une proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles. Il aborde les règles régissant ces regroupements, notamment l'équilibre des pouvoirs territoriaux, la représentation des communes déléguées au sein des conseils municipaux, l'adaptation de certaines obligations légales et les démarches de défusion.",
+ "pour": [
+  {
+   "resume": "La création d'une commune nouvelle relève de la liberté des élus locaux et ne doit pas pouvoir être bloquée par le veto d'autres collectivités territoriales.",
+   "citation": "Sincèrement, un veto d'une collectivité sur une autre s'apparente effectivement à une autorité contraire au principe de libre administration.",
+   "acteur": "PA266795",
+   "nom": "Mme Françoise Gatel",
+   "qualite": "ministre",
+   "syceron": [
+    "4251712"
+   ]
+  },
+  {
+   "resume": "Adapter les obligations relatives aux seuils de population évite d'imposer des contraintes inadaptées aux réalités géographiques et financières de ces regroupements.",
+   "citation": "ces normes sont réellement contraignantes et porteraient financièrement préjudice à la commune nouvelle, ce qui risque d'empêcher un regroupement pourtant souhaité",
+   "acteur": "PA642847",
+   "nom": "M. Thibault Bazin",
+   "qualite": "",
+   "syceron": [
+    "4252069"
+   ]
+  },
+  {
+   "resume": "Accorder des sièges supplémentaires permet de garantir que chaque village historique conserve une représentation politique dans la commune nouvelle.",
+   "citation": "Une commune nouvelle ne peut durablement fonctionner si certaines de ces communes déléguées risquent de ne plus avoir de représentants au conseil municipal.",
+   "acteur": "PA720154",
+   "nom": "Mme Nicole Dubré-Chirat",
+   "qualite": "",
+   "syceron": [
+    "4252213"
+   ]
+  },
+  {
+   "resume": "La simplification de la procédure de séparation des communes permettra de remédier aux fusions mal acceptées par les habitants.",
+   "citation": "Cela dit, ce texte devrait enfin simplifier la procédure de défusion, ce qui est bienvenu.",
+   "acteur": "PA842085",
+   "nom": "M. Sébastien Humbert",
+   "qualite": "",
+   "syceron": [
+    "4252343"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "La constitution d'une commune nouvelle peut désorganiser l'aménagement du territoire et perturber les compétences d'autres collectivités comme les départements.",
+   "citation": "cela pourrait poser un problème de continuité territoriale ou de continuité de service public.",
+   "acteur": "PA642847",
+   "nom": "M. Thibault Bazin",
+   "qualite": "",
+   "syceron": [
+    "4251720",
+    "4251722",
+    "4251724"
+   ]
+  },
+  {
+   "resume": "Accorder des dérogations aux règles communes risque d'exonérer abusivement les collectivités de leurs obligations en matière de logement social et d'accueil.",
+   "citation": "Les communes et intercommunalités se soustraient déjà à leurs obligations en matière de logement social et d'accueil des gens du voyage, et vous proposez, par ces amendements, de les laisser faire en toute légalité.",
+   "acteur": "PA794138",
+   "nom": "Mme Ségolène Amiot",
+   "qualite": "",
+   "syceron": [
+    "4252064"
+   ]
+  },
+  {
+   "resume": "L'octroi de sièges additionnels maintient un régime d'exception et ne garantit pas réellement l'élection de représentants issus de chaque commune fondatrice.",
+   "citation": "faute de sectionnement électoral, les sièges supplémentaires ne reviendraient pas nécessairement à des élus issus des communes déléguées.",
+   "acteur": "PA721296",
+   "nom": "M. Guillaume Gouffier Valente",
+   "qualite": "rapporteur",
+   "syceron": [
+    "4252235"
+   ]
+  },
+  {
+   "resume": "Les fusions sont parfois décidées sans consultation des citoyens, ce qui engendre des échecs locaux et un sentiment d'abandon.",
+   "citation": "Ces communes nouvelles ont trop souvent été décidées entre élus, sans véritable débat et sans consulter les habitants en amont.",
+   "acteur": "PA842085",
+   "nom": "M. Sébastien Humbert",
+   "qualite": "",
+   "syceron": [
+    "4252343"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-09T19:30:07+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-09T19:30:07+00:00"
 }

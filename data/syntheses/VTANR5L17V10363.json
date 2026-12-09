@@ -1,8 +1,82 @@
 {
  "uid": "VTANR5L17V10363",
  "num": 10363,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-08T15:41:48+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N090",
+ "seance_jour": "lundi 07 décembre 2026",
+ "contexte": "Le texte soumis au vote est une proposition de loi issue d'une commission mixte paritaire visant à accroître les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués (Agrasc). Il modifie plusieurs règles relatives à la saisie, la gestion et la confiscation des biens issus d'activités criminelles, tout en instaurant des dispositions pour encadrer les délais de paiement des experts judiciaires.",
+ "pour": [
+  {
+   "resume": "Le texte permet de poursuivre la recherche des avoirs dissimulés après la condamnation et d'éviter les frais inutiles en accélérant la vente ou la destruction de biens saisis.",
+   "citation": "Avec l'enquête post-sentencielle, la condamnation ne mettra plus fin à la traque : après le jugement, les enquêteurs pourront continuer à rechercher les biens que le condamné a dissimulés.",
+   "acteur": "PA842141",
+   "nom": "Mme Élisabeth de Maistre",
+   "qualite": "",
+   "syceron": [
+    "4251432"
+   ]
+  },
+  {
+   "resume": "La proposition de loi empêche les personnes condamnées d'échapper à la confiscation de leurs biens par la fuite et adapte la gestion des avoirs aux nouveaux actifs comme les cryptomonnaies.",
+   "citation": "Les confiscations prononcées contre une personne en fuite, souvent un chef de réseau installé à l'étranger, pourront enfin être exécutées. La fuite cesse d'être une stratégie patrimoniale.",
+   "acteur": "PA805166",
+   "nom": "Mme Anne Bergantz",
+   "qualite": "",
+   "syceron": [
+    "4251455"
+   ]
+  },
+  {
+   "resume": "La réforme pallie les lacunes opérationnelles du système judiciaire en facilitant l'exécution des peines et en apportant un cadre pour réduire les délais de rémunération des experts judiciaires.",
+   "citation": "Ce texte pose les premiers jalons d'un encadrement légal de ces délais, progressivement ramenés à trente jours d'ici à 2029.",
+   "acteur": "PA842183",
+   "nom": "M. Benoît Blanchard",
+   "qualite": "",
+   "syceron": [
+    "4251466"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "La possibilité de détruire des biens avant tout jugement porte atteinte aux droits de la défense, et l'encadrement des paiements des experts ne résout pas la question des moyens.",
+   "citation": "nous restons fermement opposés aux mesures qui contreviennent aux droits de la défense, notamment celles qui permettent la destruction des biens avant toute condamnation",
+   "acteur": "PA842187",
+   "nom": "Mme Gabrielle Cathala",
+   "qualite": "",
+   "syceron": [
+    "4251411",
+    "4251413",
+    "4251415",
+    "4251417"
+   ]
+  },
+  {
+   "resume": "Faire courir le délai de paiement des experts à partir de la certification par l'autorité plutôt que du dépôt du mémoire risque de maintenir les retards de rémunération.",
+   "citation": "il ne court plus à compter du dépôt par l'expert du mémoire de frais, mais à compter de sa certification par l'administration. Cette modification change tout.",
+   "acteur": "PA841893",
+   "nom": "Mme Céline Thiébault-Martinez",
+   "qualite": "",
+   "syceron": [
+    "4251421"
+   ]
+  },
+  {
+   "resume": "Le texte ne permet pas suffisamment aux collectivités locales de réutiliser les biens immobiliers confisqués pour lutter contre le mal-logement ou développer des projets sociaux.",
+   "citation": "Tout au long des débats, nous avons demandé que les collectivités territoriales puissent plus facilement les utiliser pour lutter contre l'habitat indigne et pour développer des projets de logement d'utilité publique.",
+   "acteur": "PA794022",
+   "nom": "M. Jérémie Iordanoff",
+   "qualite": "",
+   "syceron": [
+    "4251445"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-09T19:32:09+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-09T19:32:09+00:00"
 }
