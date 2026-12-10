@@ -700,7 +700,7 @@
   "xml/compteRendu/CRSANR5L17S2027O1N092.xml": "RUANR5L17S2027IDS31113",
   "xml/compteRendu/CRSANR5L17S2027O1N091.xml": "RUANR5L17S2027IDS31112"
  },
- "derniere_execution": "2026-12-09T19:32:17+00:00",
+ "derniere_execution": "2026-12-10T03:36:53+00:00",
  "dernier_quotidien": "2026-12-09T19:32:17+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
@@ -856,5 +856,5 @@
    "debat": true
   }
  },
- "canal_maj": "2026-12-09"
+ "canal_maj": "2026-12-10"
 }
