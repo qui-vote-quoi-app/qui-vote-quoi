@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e7aeec-66231ba9ba434\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d25aaa-66229769e3b7c\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b2527e-662369f010128\""
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e89a76-6624ae02d5cd5\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d260ec-6623d92a50bbe\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b2db8f-6624838a1b5af\""
  },
- "dernier_num": 10381,
+ "dernier_num": 10395,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -698,10 +698,11 @@
   "xml/compteRendu/CRSANR5L17S2027O1N089.xml": "RUANR5L17S2027IDS31138",
   "xml/compteRendu/CRSANR5L17S2027O1N090.xml": "RUANR5L17S2027IDS31110",
   "xml/compteRendu/CRSANR5L17S2027O1N092.xml": "RUANR5L17S2027IDS31113",
-  "xml/compteRendu/CRSANR5L17S2027O1N091.xml": "RUANR5L17S2027IDS31112"
+  "xml/compteRendu/CRSANR5L17S2027O1N091.xml": "RUANR5L17S2027IDS31112",
+  "xml/compteRendu/CRSANR5L17S2027O1N093.xml": "RUANR5L17S2027IDS31115"
  },
- "derniere_execution": "2026-12-10T03:36:53+00:00",
- "dernier_quotidien": "2026-12-09T19:32:17+00:00",
+ "derniere_execution": "2026-12-10T20:04:15+00:00",
+ "dernier_quotidien": "2026-12-10T20:04:15+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -854,6 +855,27 @@
    "legende": "✅ <b>Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie les règles relatives à la création et au fonctionnement des communes nouvelles. Il permet notamment au représentant de l'État dans le département de prendre l'initiative d'une telle création sous certaines conditions et simplifie les procédures de modification de leurs limites territoriales. Il adapte en outre des dispositions financières, électorales et relatives à la composition des conseils municipaux.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n🟥 LFI-NFP\n\n#Lois",
    "dossier": "DLR5L17N53456",
    "debat": true
+  },
+  "10382": {
+   "id": 46,
+   "legende": "✅ <b>Projet de loi relatif à la protection des enfants : texte de compromis avec le Sénat</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie les règles relatives à la protection des enfants en encadrant la durée de certaines mesures d'assistance éducative et les délais applicables au statut des mineurs. Il favorise l'accueil à dimension familiale en modifiant l'instruction des demandes d'agrément des assistants familiaux et en renforçant le contrôle des antécédents judiciaires des personnes accueillant un enfant. Enfin, il assouplit les modalités de prise en charge et d'accompagnement éducatif ainsi que les conditions de mise en œuvre d</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · DR · DEM · HOR · LIOT · UDR · NI\n🟥 GDR\n⬜ LFI-NFP · SOC · ECOS\n\n#CommissionSpeciale",
+   "dossier": "DLR5L17N54372",
+   "debat": true
+  },
+  "10383": {
+   "id": 47,
+   "legende": "✅ <b>Mettre fin au devoir conjugal : texte de compromis avec le Sénat</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie le code civil pour préciser que chacun doit respecter le consentement de l'autre au sein du couple. Il prévoit également qu'un divorce pour faute ne peut pas être fondé sur l'absence ou le refus de relations sexuelles.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n\n#Lois",
+   "dossier": "DLR5L17N53279"
+  },
+  "10385": {
+   "id": 48,
+   "legende": "✅ <b>Proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Off</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte modifie les règles de calcul, de déclaration et de recouvrement des contributions versées par les collectivités territoriales et les personnes morales propriétaires de bois et forêts relevant du régime forestier à l'Office national des forêts. Il fixe les taux et l'assiette de la contribution aux frais de garderie et de la contribution additionnelle, et confie à l'Office national des forêts la compétence pour les recouvrer, les contrôler et traiter les réclamations. Enfin, il intègre l'Office national des </blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n\n#DeveloppementDurable",
+   "dossier": "DLR5L17N54778"
+  },
+  "10395": {
+   "id": 49,
+   "legende": "✅ <b>Proposition de loi visant à conforter la filière cinématographique en France</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte encadre les formules d'accès illimité au cinéma en instaurant un prix plancher de référence par place et un contrat-type homologué pour les exploitants associés. Il permet au Centre national du cinéma d'imposer des engagements de diffusion d'œuvres d'art et d'essai dans les zones peu peuplées. Il conditionne les aides publiques au respect d'exigences environnementales, salariales et à l'absence de condamnation pour violences en cas de manquement de l'employeur. Enfin, il ajuste les règles de blocage des si</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n⬜ LFI-NFP\n\n#AffairesCulturellesEducation",
+   "dossier": "DLR5L16N48687"
   }
  },
  "canal_maj": "2026-12-10"

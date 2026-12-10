@@ -1,0 +1,90 @@
+{
+ "uid": "VTANR5L17V10382",
+ "num": 10382,
+ "statut": "publiee",
+ "cree_le": "2026-12-10T19:54:12+00:00",
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N093",
+ "seance_jour": "mercredi 09 décembre 2026",
+ "contexte": "Le projet de loi relatif à la protection des enfants, soumis au vote dans sa version issue de la commission mixte paritaire, entend réformer le système de l'aide sociale à l'enfance et renforcer les mesures de lutte contre les violences faites aux mineurs. Il prévoit notamment la généralisation des contrôles d'honorabilité pour les intervenants auprès d'enfants, l'imprescriptibilité des crimes sexuels sur mineurs et la priorité donnée à l'accueil par des proches.",
+ "pour": [
+  {
+   "resume": "Le texte améliore la détection des risques et renforce le volet judiciaire en rendant les viols commis sur des mineurs imprescriptibles et en élargissant le contrôle des antécédents.",
+   "citation": "Le contrôle des antécédents judiciaires, que notre collègue Nathalie Colin-Oesterlé avait réécrit en première lecture et que la navette a consolidé, s'appliquera désormais à toutes les personnes qui travaillent ou interviennent auprès des enfants, salariés comme bénévoles.",
+   "acteur": "PA267780",
+   "nom": "Mme Agnès Firmin Le Bodo",
+   "qualite": "",
+   "syceron": [
+    "4253174"
+   ]
+  },
+  {
+   "resume": "Le projet instaure une ordonnance de protection permettant d'intervenir en urgence pour écarter un parent dangereux et mettre l'enfant en sécurité.",
+   "citation": "Lorsqu'un danger émane de l'un des parents, le procureur pourra prendre des mesures en urgence pour protéger provisoirement l'enfant avant que le juge ne soit saisi.",
+   "acteur": "PA793796",
+   "nom": "M. David Taupiac",
+   "qualite": "",
+   "syceron": [
+    "4253185"
+   ]
+  },
+  {
+   "resume": "La réforme durcit les sanctions contre les auteurs de violences sexuelles répétées sur les plus jeunes et pérennise l'imprescriptibilité de ces actes.",
+   "citation": "Les auteurs de viols en série encourront trente années de réclusion criminelle, voire la perpétuité lorsque l'un de ces viols aura été commis sur un enfant de moins de 15 ans.",
+   "acteur": "PA878242",
+   "nom": "M. Antoine Valentin",
+   "qualite": "",
+   "syceron": [
+    "4253644",
+    "4253647"
+   ]
+  },
+  {
+   "resume": "La prise en charge est améliorée grâce au suivi par un dossier numérique unique et à la priorité accordée à l'accueil par des proches ou tiers de confiance.",
+   "citation": "Demain, chaque enfant sera accompagné d'un dossier unique qui rassemblera son projet, les décisions relatives à sa santé, sa scolarité et ses lieux d'accueil.",
+   "acteur": "PA718820",
+   "nom": "Mme Pauline Cestrières",
+   "qualite": "",
+   "syceron": [
+    "4253200"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le texte repose principalement sur une surenchère pénale prise sous le coup de l'émotion sans apporter de budget pérenne ni de politique de prévention des infractions.",
+   "citation": "En l'occurrence, la surenchère pénale n'aboutira pas à une meilleure protection des enfants. Surtout, elle constitue une réaction facile, parce qu'elle répond au ressentiment sans prendre en charge le difficile problème de la prévention des crimes.",
+   "acteur": "PA793174",
+   "nom": "M. Yannick Monnet",
+   "qualite": "",
+   "syceron": [
+    "4253633"
+   ]
+  },
+  {
+   "resume": "Le compromis réintroduit le recours dérogatoire à l'hébergement hôtelier, un dispositif de placement précaire connu pour exposer les mineurs à de graves dangers.",
+   "citation": "L'accord conclu par la commission mixte paritaire comporte en outre de graves régressions, telles que la réintroduction de la possibilité de recourir aux placements dérogatoires, en particulier à l'hôtel, alors que l'Assemblée l'avait supprimée.",
+   "acteur": "PA793174",
+   "nom": "M. Yannick Monnet",
+   "qualite": "",
+   "syceron": [
+    "4253633"
+   ]
+  },
+  {
+   "resume": "L'ouverture des structures d'accueil à des acteurs privés à but lucratif et le manque de financements publics pérennes affaiblissent le service public de la protection de l'enfance.",
+   "citation": "La possibilité que des organismes privés à but lucratif gèrent des structures d'accueil a aussi été réintroduite.",
+   "acteur": "PA793174",
+   "nom": "M. Yannick Monnet",
+   "qualite": "",
+   "syceron": [
+    "4253633"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-10T19:57:53+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-10T19:57:53+00:00"
+}

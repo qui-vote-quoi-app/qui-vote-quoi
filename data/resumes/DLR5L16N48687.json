@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L16N48687",
+ "texte": "PIONANR5L17B0131",
+ "tentatives": 1,
+ "longueur": 8969,
+ "statut": "publie",
+ "resume": "Le texte encadre les formules d'accès illimité au cinéma en instaurant un prix plancher de référence par place et un contrat-type homologué pour les exploitants associés. Il permet au Centre national du cinéma d'imposer des engagements de diffusion d'œuvres d'art et d'essai dans les zones peu peuplées. Il conditionne les aides publiques au respect d'exigences environnementales, salariales et à l'absence de condamnation pour violences en cas de manquement de l'employeur. Enfin, il ajuste les règles de blocage des sites illicites par l'Arcom.",
+ "modele": "gemini:gemini-flash-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-10T19:58+00:00"
+}
