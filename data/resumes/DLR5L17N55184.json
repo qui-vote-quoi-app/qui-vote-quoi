@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N55184",
+ "texte": "PIONANR5L17B3412",
+ "tentatives": 1,
+ "longueur": 3929,
+ "statut": "publie",
+ "resume": "Le texte permet d'adapter le remboursement de l'éco-prêt à taux zéro aux économies d'énergie prévisionnelles générées par les travaux de rénovation, pour les particuliers et les syndicats de copropriétaires. Les mensualités sont plafonnées à 90 % de ces économies estimées, pour une durée maximale de vingt ans. Les établissements prêteurs doivent intégrer ces gains énergétiques dans l'évaluation de la solvabilité de l'emprunteur et motiver par écrit tout refus. La mesure s'applique aux offres de prêt émises à partir du 1er janvier 2027.",
+ "modele": "gemini:gemini-flash-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-11T06:12+00:00"
+}

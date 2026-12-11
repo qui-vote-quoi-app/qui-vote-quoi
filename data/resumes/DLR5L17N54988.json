@@ -1,0 +1,11 @@
+{
+ "dossier": "DLR5L17N54988",
+ "texte": "PIONANR5L17B3243",
+ "tentatives": 1,
+ "longueur": 3458,
+ "statut": "publie",
+ "resume": "Le texte rend obligatoire le suivi médical des chefs d’entreprise par les services de prévention et de santé au travail, au même niveau que celui prévu pour les salariés. Il instaure un suivi renforcé pour les dirigeants en incapacité ou présentant un risque pour leur santé, incluant des préconisations d'activité, une information sur la continuité de gestion et des orientations d'aide. Enfin, il demande au Gouvernement un rapport évaluant la situation des dirigeants de TPE et PME face à la maladie grave.",
+ "modele": "gemini:gemini-flash-latest",
+ "erreurs": [],
+ "genere_le": "2026-12-11T06:12+00:00"
+}

@@ -1,8 +1,60 @@
 {
  "uid": "VTANR5L17V10383",
  "num": 10383,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-10T19:54:12+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N093",
+ "seance_jour": "mercredi 09 décembre 2026",
+ "contexte": "L'Assemblée nationale examine, dans le cadre des conclusions de la commission mixte paritaire, la proposition de loi visant à mettre fin au devoir conjugal. Le texte modifie le code civil pour préciser explicitement que l'obligation de communauté de vie entre époux n'emporte aucune obligation d'avoir des relations sexuelles.",
+ "pour": [
+  {
+   "resume": "La mesure met fin à la contradiction juridique entre la répression pénale du viol conjugal et la sanction civile du refus de relations intimes dans le cadre du divorce.",
+   "citation": "Pendant des décennies, le droit en vigueur a entretenu une contradiction absolument insoutenable : d'un côté, un droit pénal qui réprimait le viol conjugal ; de l'autre, un droit civil qui permettait de juger une femme fautive et de lui faire supporter les conséquences financières d'un divorce pour faute",
+   "acteur": "PA841701",
+   "nom": "Mme Léa Balage El Mariky",
+   "qualite": "",
+   "syceron": [
+    "4253669"
+   ]
+  },
+  {
+   "resume": "L'inscription claire de l'absence d'obligation de relations sexuelles permet de mieux reconnaître les violences conjugales et d'assurer une prévention dès la célébration de l'union.",
+   "citation": "Cette clarification est d'abord nécessaire pour nommer et reconnaître la réalité des violences conjugales. Car celles-ci ne commencent pas toujours par des coups : elles s'installent souvent par l'insistance, la culpabilité, la pression psychologique ou l'ignorance d'un \" non \".",
+   "acteur": "PA721234",
+   "nom": "Mme Maud Petit",
+   "qualite": "",
+   "syceron": [
+    "4253676"
+   ]
+  },
+  {
+   "resume": "Cette modification tire les conséquences de la condamnation de la France par la justice européenne en rappelant que le consentement intime n'est jamais aliéné par le mariage.",
+   "citation": "Le 23 janvier 2025, la Cour européenne des droits de l'homme a condamné la France pour avoir prononcé un divorce aux torts exclusifs d'une femme au motif qu'elle avait cessé d'entretenir des relations sexuelles avec son époux.",
+   "acteur": "PA794518",
+   "nom": "M. Pierre Marle",
+   "qualite": "",
+   "syceron": [
+    "4253685",
+    "4253767"
+   ]
+  },
+  {
+   "resume": "La loi clarifie l'engagement matrimonial à la source en empêchant que l'abstinence soit retenue comme une faute, tout en préservant les autres devoirs du mariage.",
+   "citation": "Une fois le principe posé à l'article 215, le refus de relations sexuelles ne peut plus constituer une violation des devoirs du mariage. L'article 242 reste intact et le divorce pour faute reste applicable pour tous les autres manquements",
+   "acteur": "PA840773",
+   "nom": "M. Olivier Fayssat",
+   "qualite": "",
+   "syceron": [
+    "4253867",
+    "4253873"
+   ]
+  }
+ ],
+ "contre": [],
+ "ecartes": [],
+ "genere_le": "2026-12-11T06:12:31+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-11T06:12:31+00:00"
 }

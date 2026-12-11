@@ -1,8 +1,92 @@
 {
  "uid": "VTANR5L17V10385",
  "num": 10385,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-10T19:54:12+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N094",
+ "seance_jour": "jeudi 10 décembre 2026",
+ "contexte": "Cette proposition de loi fait suite à une décision du Conseil constitutionnel ayant invalidé les modalités de recouvrement des contributions versées à l'Office national des forêts par les collectivités propriétaires de bois. Le texte rétablit leur cadre légal, redéfinit leur assiette de calcul et fixe les règles relatives à la composition du conseil d'administration de l'établissement public.",
+ "pour": [
+  {
+   "resume": "L'adoption rapide du texte est indispensable pour éviter à l'organisme la perte définitive de plusieurs dizaines de millions d'euros de recettes.",
+   "citation": "Sans promulgation d'ici là, l'Office perdrait définitivement une trentaine de millions d'euros alors que son résultat net est tombé à 5 millions l'an dernier.",
+   "acteur": "PA842183",
+   "nom": "M. Benoît Blanchard",
+   "qualite": "",
+   "syceron": [
+    "4253802"
+   ]
+  },
+  {
+   "resume": "Le maintien du format actuel du conseil d'administration évite un élargissement excessif de l'instance et bénéficie du soutien des personnels.",
+   "citation": "L'article 2 range l'ONF parmi les établissements que cette loi exclut, ce qui maintient la composition actuelle. Les représentants des personnels de droit public comme de droit privé se sont eux-mêmes prononcés pour",
+   "acteur": "PA842183",
+   "nom": "M. Benoît Blanchard",
+   "qualite": "",
+   "syceron": [
+    "4253802"
+   ]
+  },
+  {
+   "resume": "La redéfinition des éléments pris en compte dans le calcul de la contribution permet d'éteindre de nombreux litiges juridiques.",
+   "citation": "Par ailleurs, elle exclut de l'assiette les recettes à l'origine des contentieux : carrières, énergies renouvelables, réseaux de gaz et d'électricité, antennes de télécommunications. Cette solution de compromis représente un manque à gagner",
+   "acteur": "PA721852",
+   "nom": "Mme Marie Lebec",
+   "qualite": "",
+   "syceron": [
+    "4254150"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "L'exclusion de certaines recettes de l'assiette de calcul engendre une baisse directe de plusieurs millions d'euros pour le budget de l'établissement public.",
+   "citation": "Cette réduction est présentée comme un compromis avec les communes forestières, mais elle entraînera une perte nette d'environ 4,5 millions d'euros par an pour l'ONF par rapport au régime antérieur.",
+   "acteur": "PA794710",
+   "nom": "M. Julien Brugerolles",
+   "qualite": "",
+   "syceron": [
+    "4253809"
+   ]
+  },
+  {
+   "resume": "La gouvernance prévue par la proposition de loi n'accorde pas une représentation suffisante aux territoires d'outre-mer.",
+   "citation": "Concernant l'article 2 et la composition du conseil d'administration, nous regrettons que la proposition n'ait pas fait droit à une meilleure représentation des territoires ultramarins.",
+   "acteur": "PA794710",
+   "nom": "M. Julien Brugerolles",
+   "qualite": "",
+   "syceron": [
+    "4253809"
+   ]
+  },
+  {
+   "resume": "Le texte ne remédie pas au manque structurel de moyens et de financements publics nécessaires pour assurer les missions de l'établissement.",
+   "citation": "Dans ce contexte, le texte que nous examinons aujourd'hui n'est clairement pas à la hauteur. Il ne résout pas le problème structurel du mode de financement de la protection des forêts.",
+   "acteur": "PA793912",
+   "nom": "M. Sylvain Carrière",
+   "qualite": "",
+   "syceron": [
+    "4253832",
+    "4254135"
+   ]
+  },
+  {
+   "resume": "La réduction de l'assiette fragilise les recettes et accroît la dépendance de la gestion forestière vis-à-vis des ventes commerciales de bois.",
+   "citation": "Nous devons sortir de la logique qui conduit l'ONF à dépendre toujours davantage des recettes tirées de la vente du bois.",
+   "acteur": "PA793980",
+   "nom": "M. Charles Fournier",
+   "qualite": "",
+   "syceron": [
+    "4254144"
+   ]
+  }
+ ],
+ "ecartes": [
+  "Argument pour n°3 : la citation ne figure pas mot pour mot dans P6."
+ ],
+ "genere_le": "2026-12-11T06:11:28+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-11T06:11:28+00:00"
 }

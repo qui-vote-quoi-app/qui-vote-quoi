@@ -1,8 +1,102 @@
 {
  "uid": "VTANR5L17V10395",
  "num": 10395,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-10T19:54:12+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N094",
+ "seance_jour": "jeudi 10 décembre 2026",
+ "contexte": "L'Assemblée nationale se prononce sur l'ensemble d'une proposition de loi visant à soutenir et moderniser la filière cinématographique française. Le texte aborde notamment la régulation des formules d'abonnement illimité, la diffusion des films d'art et d'essai sur tout le territoire et l'attribution des aides publiques selon des critères sociaux et écologiques.",
+ "pour": [
+  {
+   "resume": "La simplification des abonnements illimités et la fixation d'un prix de référence permettent de fidéliser les jeunes publics tout en assurant une rémunération équitable aux distributeurs et aux ayants droit.",
+   "citation": "Pour attirer les jeunes dans les salles, les abonnements illimités sont simplifiés.",
+   "acteur": "PA841595",
+   "nom": "Mme Cendrine Chazé",
+   "qualite": "",
+   "syceron": [
+    "4254983",
+    "4254985",
+    "4255141",
+    "4254993"
+   ]
+  },
+  {
+   "resume": "L'élargissement de la diffusion des films d'art et d'essai favorise l'accès à une programmation diversifiée dans l'ensemble des territoires, y compris les zones rurales et les petites salles.",
+   "citation": "Au cœur de la réforme, l'article 4 vise à diffuser plus largement les films d'art et d'essai sur l'ensemble du territoire.",
+   "acteur": "PA841595",
+   "nom": "Mme Cendrine Chazé",
+   "qualite": "",
+   "syceron": [
+    "4254983",
+    "4254985",
+    "4255141",
+    "4254993"
+   ]
+  },
+  {
+   "resume": "Le conditionnement des aides publiques soutient la transition écologique et favorise la lutte contre les violences sexistes et sexuelles sur les lieux de tournage.",
+   "citation": "Enfin, nous saluons les dispositions qui lient davantage les aides du CNC aux grandes exigences sociales et environnementales.",
+   "acteur": "PA842195",
+   "nom": "M. Romain Eskenazi",
+   "qualite": "",
+   "syceron": [
+    "4254618",
+    "4254623",
+    "4254626"
+   ]
+  },
+  {
+   "resume": "Le renforcement des procédures contre les sites miroirs permet de freiner le piratage, qui occasionne d'importantes pertes financières pour le secteur cinématographique.",
+   "citation": "Enfin, le Sénat a ajouté une disposition visant à lutter contre le piratage de films, en renforçant la procédure de lutte contre les sites miroirs.",
+   "acteur": "PA841595",
+   "nom": "Mme Cendrine Chazé",
+   "qualite": "",
+   "syceron": [
+    "4254983",
+    "4254985",
+    "4255141",
+    "4254993"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le texte reste trop timide car il renvoie l'indexation du prix de référence des cartes illimitées à un décret plutôt que de l'inscrire directement dans la loi.",
+   "citation": "Nous n'avons pas coutume, au Parlement, de considérer comme satisfait un amendement qui dépend d'un décret. En tant que parlementaires, nous aimerions que les choses soient garanties dans la loi",
+   "acteur": "PA791824",
+   "nom": "Mme Sarah Legrain",
+   "qualite": "",
+   "syceron": [
+    "4254020"
+   ]
+  },
+  {
+   "resume": "Le mécanisme prévu pour les engagements de distribution risque d'affaiblir les films les plus modestes au profit d'un nombre restreint d'œuvres déjà reconnues.",
+   "citation": "Le type d'engagements de distribution prévu par l'article risque, sous couvert d'amplifier la distribution des films art et essai, de pénaliser ceux qui sont moins porteurs et les plus susceptibles de manquer d'exposition.",
+   "acteur": "PA791824",
+   "nom": "Mme Sarah Legrain",
+   "qualite": "",
+   "syceron": [
+    "4254070",
+    "4254087"
+   ]
+  },
+  {
+   "resume": "La proposition de loi ne règle pas les failles existantes relatives aux engagements de programmation et aux dérives de certains grands circuits exploitants.",
+   "citation": "Cette proposition de loi ne prend pas en compte les défaillances du système des engagements de programmation, qui ne sont pas suffisamment contrôlés par la médiatrice du cinéma.",
+   "acteur": "PA791824",
+   "nom": "Mme Sarah Legrain",
+   "qualite": "",
+   "syceron": [
+    "4254070",
+    "4254087"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-11T06:10:59+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-11T06:10:59+00:00"
 }
