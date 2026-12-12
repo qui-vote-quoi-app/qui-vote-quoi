@@ -1,8 +1,53 @@
 {
  "uid": "VTANR5L17V10417",
  "num": 10417,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-11T21:05:22+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N096",
+ "seance_jour": "jeudi 10 décembre 2026",
+ "contexte": "Le vote porte sur l'ensemble d'une proposition de loi examinée en première lecture, dont l'objectif est d'améliorer la protection, la prévention et l'accompagnement des dirigeants de petites et moyennes entreprises en cas de maladie ou d'accident.",
+ "pour": [
+  {
+   "resume": "Le texte répond aux besoins concrets des patrons de PME en favorisant la prévention, le soutien financier et professionnel pendant l'épreuve, ainsi que le retour à l'activité grâce au droit à l'oubli.",
+   "citation": "C'est exactement ce qu'il faut faire : les inciter à aller vers davantage de prévention face à la maladie ou à l'accident ; les aider, quand la maladie est là, à gérer leur entreprise et à subvenir à leur vie quotidienne ; et surtout, après la maladie, leur permettre de reprendre une activité et de créer de la richesse, en bénéficiant d'un droit à l'oubli.",
+   "acteur": "PA793270",
+   "nom": "M. Jean-François Rousset",
+   "qualite": "",
+   "syceron": [
+    "4255652"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le texte est jugé insuffisant et vidé de sa substance, car il ne crée aucun droit concret ni avancée sur les jours de carence ou les moyens médicaux.",
+   "citation": "Ce texte promettait un droit aux dirigeants d'entreprise malades ; il ne leur laisse qu'une promesse.",
+   "acteur": "PA795844",
+   "nom": "Mme Karen Erodi",
+   "qualite": "",
+   "syceron": [
+    "4255654",
+    "4255741",
+    "4255744"
+   ]
+  },
+  {
+   "resume": "La proposition de loi échoue à protéger efficacement les artisans et travailleurs indépendants les plus modestes face aux difficultés de santé et à la perte de revenus.",
+   "citation": "Ce texte ne protégera ni la boulangère qui ouvre à cinq heures du matin, bien qu'elle souffre de pathologies lourdes, ni l'électricien qui remonte sur son escabeau avant d'être guéri de son lumbago, ni le livreur ubérisé renversé par une voiture.",
+   "acteur": "PA795844",
+   "nom": "Mme Karen Erodi",
+   "qualite": "",
+   "syceron": [
+    "4255654",
+    "4255741",
+    "4255744"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-12T06:09:14+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-12T06:09:14+00:00"
 }

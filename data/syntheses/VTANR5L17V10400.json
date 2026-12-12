@@ -1,8 +1,69 @@
 {
  "uid": "VTANR5L17V10400",
  "num": 10400,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-11T21:05:22+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N094",
+ "seance_jour": "jeudi 10 décembre 2026",
+ "contexte": "Cette proposition de loi vise à faciliter le financement de la rénovation énergétique des logements en adaptant les conditions de l'éco-prêt à taux zéro (éco-PTZ). Le texte prévoit notamment la possibilité d'adosser et de plafonner les mensualités de remboursement à 90 % des économies d'énergie estimées après travaux, sur une durée maximale pouvant atteindre vingt ans.",
+ "pour": [
+  {
+   "resume": "L'adossement des remboursements aux économies d'énergie futures permettrait d'ouvrir l'accès aux prêts pour des ménages freinés par leur capacité d'emprunt.",
+   "citation": "L'emprunteur pourra demander que les mensualités de son éco-PTZ soient plafonnées à 90 % des économies attendues, sur une durée pouvant atteindre vingt ans ou davantage, et la banque devra motiver par écrit tout refus éventuel.",
+   "acteur": "PA841107",
+   "nom": "M. Jacques Oberti",
+   "qualite": "",
+   "syceron": [
+    "4254803"
+   ]
+  },
+  {
+   "resume": "L'étalement des mensualités sur une plus longue période offre une solution supplémentaire pour les classes moyennes et modestes afin de réaliser des rénovations.",
+   "citation": "une mensualité potentiellement plus faible, étalée sur quinze à vingt ans, permettrait à des ménages aux revenus modestes de réaliser des travaux.",
+   "acteur": "PA842045",
+   "nom": "Mme Julie Ozenne",
+   "qualite": "",
+   "syceron": [
+    "4254828"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Les économies d'énergie réelles risquent d'être inférieures aux estimations, ce qui pourrait alourdir la charge financière pesant sur les ménages.",
+   "citation": "Il ne faudrait donc pas qu'un dispositif conçu pour alléger les factures des Français se traduise, à terme, par une charge financière supplémentaire pour les ménages.",
+   "acteur": "PA793094",
+   "nom": "M. Nicolas Ray",
+   "qualite": "",
+   "syceron": [
+    "4254820"
+   ]
+  },
+  {
+   "resume": "Le coût budgétaire pour les finances publiques n'est pas chiffré, dans un contexte d'augmentation des dépenses liées à l'éco-prêt à taux zéro.",
+   "citation": "Or nous ne disposons d'aucune estimation du surcoût qu'engendrerait votre proposition de loi, compte tenu de l'allongement potentiel de la durée des prêts et de l'augmentation attendue du nombre de bénéficiaires.",
+   "acteur": "PA793094",
+   "nom": "M. Nicolas Ray",
+   "qualite": "",
+   "syceron": [
+    "4254820"
+   ]
+  },
+  {
+   "resume": "L'octroi d'un prêt implique un endettement qui ne résout pas la difficulté financière des foyers les plus fragiles, contrairement aux aides directes.",
+   "citation": "La prime n'implique pas un endettement qui demeure inaccessible aux foyers les plus fragiles. Même sans intérêts, un prêt ne remplace pas une subvention !",
+   "acteur": "PA842045",
+   "nom": "Mme Julie Ozenne",
+   "qualite": "",
+   "syceron": [
+    "4254828"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-12T06:09:52+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-12T06:09:52+00:00"
 }

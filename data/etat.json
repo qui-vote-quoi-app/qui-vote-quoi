@@ -1,8 +1,8 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e955de-6625efca124ce\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26913-66251b1d325f8\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339b0-6626087cbacd8\""
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e955e0-6626406f6500d\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26b94-66265cf1ed0b8\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339bf-662658f79ac0c\""
  },
  "dernier_num": 10420,
  "cr_index": {
@@ -701,9 +701,12 @@
   "xml/compteRendu/CRSANR5L17S2027O1N091.xml": "RUANR5L17S2027IDS31112",
   "xml/compteRendu/CRSANR5L17S2027O1N093.xml": "RUANR5L17S2027IDS31115",
   "xml/compteRendu/CRSANR5L17S2027O1N095.xml": "RUANR5L17S2027IDS31118",
-  "xml/compteRendu/CRSANR5L17S2027O1N094.xml": "RUANR5L17S2027IDS31117"
+  "xml/compteRendu/CRSANR5L17S2027O1N094.xml": "RUANR5L17S2027IDS31117",
+  "xml/compteRendu/CRSANR5L17S2027O1N098.xml": "RUANR5L17S2027IDS31121",
+  "xml/compteRendu/CRSANR5L17S2027O1N097.xml": "RUANR5L17S2027IDS31120",
+  "xml/compteRendu/CRSANR5L17S2027O1N096.xml": "RUANR5L17S2027IDS31119"
  },
- "derniere_execution": "2026-12-12T00:31:36+00:00",
+ "derniere_execution": "2026-12-12T06:09:59+00:00",
  "dernier_quotidien": "2026-12-12T00:31:36+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
@@ -885,12 +888,14 @@
   "10400": {
    "id": 51,
    "legende": "✅ <b>Faciliter le financement de la rénovation énergétique par les économies d'énergie</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte permet d'adapter le remboursement de l'éco-prêt à taux zéro aux économies d'énergie prévisionnelles générées par les travaux de rénovation, pour les particuliers et les syndicats de copropriétaires. Les mensualités sont plafonnées à 90 % de ces économies estimées, pour une durée maximale de vingt ans. Les établissements prêteurs doivent intégrer ces gains énergétiques dans l'évaluation de la solvabilité de l'emprunteur et motiver par écrit tout refus. La mesure s'applique aux offres de prêt émises à partir</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 EPR · SOC · ECOS · DEM · LIOT · GDR · UDR\n⬜ RN · LFI-NFP · DR · HOR · NI\n\n#Finances",
-   "dossier": "DLR5L17N55184"
+   "dossier": "DLR5L17N55184",
+   "debat": true
   },
   "10417": {
    "id": 52,
    "legende": "✅ <b>Renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte rend obligatoire le suivi médical des chefs d’entreprise par les services de prévention et de santé au travail, au même niveau que celui prévu pour les salariés. Il instaure un suivi renforcé pour les dirigeants en incapacité ou présentant un risque pour leur santé, incluant des préconisations d'activité, une information sur la continuité de gestion et des orientations d'aide. Enfin, il demande au Gouvernement un rapport évaluant la situation des dirigeants de TPE et PME face à la maladie grave.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · DEM · HOR · LIOT · UDR · NI\n⬜ LFI-NFP · ECOS · GDR\n\n#AffairesSociales",
-   "dossier": "DLR5L17N54988"
+   "dossier": "DLR5L17N54988",
+   "debat": true
   },
   "10419": {
    "id": 53,
