@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e955e0-6627d2c93f2ec\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26bad-66279ecee4c47\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e96d78-66296533df5bd\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26bb0-6628e0b86cfe0\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339d5-66279ad76d01a\""
  },
- "dernier_num": 10420,
+ "dernier_num": 10422,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -706,8 +706,8 @@
   "xml/compteRendu/CRSANR5L17S2027O1N097.xml": "RUANR5L17S2027IDS31120",
   "xml/compteRendu/CRSANR5L17S2027O1N096.xml": "RUANR5L17S2027IDS31119"
  },
- "derniere_execution": "2026-12-14T03:58:26+00:00",
- "dernier_quotidien": "2026-12-14T00:07:07+00:00",
+ "derniere_execution": "2026-12-14T21:13:15+00:00",
+ "dernier_quotidien": "2026-12-14T21:13:15+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -906,6 +906,16 @@
    "id": 54,
    "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur le vote, en nouvelle lecture, de la première partie du projet de loi de financ</b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
    "dossier": "DLR5L17N55353"
+  },
+  "10421": {
+   "id": 56,
+   "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur la deuxième partie et l'article liminaire du projet de loi de financement  de </b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
+   "dossier": "DLR5L17N55396"
+  },
+  "10422": {
+   "id": 57,
+   "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur la deuxième partie et l'article liminaire du projet de loi de financement  de </b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
+   "dossier": "DLR5L17N55396"
   }
  },
  "canal_maj": "2026-12-14"
