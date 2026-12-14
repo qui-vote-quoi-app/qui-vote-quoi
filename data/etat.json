@@ -706,8 +706,8 @@
   "xml/compteRendu/CRSANR5L17S2027O1N097.xml": "RUANR5L17S2027IDS31120",
   "xml/compteRendu/CRSANR5L17S2027O1N096.xml": "RUANR5L17S2027IDS31119"
  },
- "derniere_execution": "2026-12-13T19:16:26+00:00",
- "dernier_quotidien": "2026-12-13T19:16:26+00:00",
+ "derniere_execution": "2026-12-14T00:07:07+00:00",
+ "dernier_quotidien": "2026-12-14T00:07:07+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -908,5 +908,5 @@
    "dossier": "DLR5L17N55353"
   }
  },
- "canal_maj": "2026-12-13"
+ "canal_maj": "2026-12-14"
 }
