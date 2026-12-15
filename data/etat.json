@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e96d78-66296533df5bd\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26bb0-6628e0b86cfe0\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e9978e-6629b59027583\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26c4d-662a229754351\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339d5-66279ad76d01a\""
  },
- "dernier_num": 10422,
+ "dernier_num": 10425,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -706,8 +706,8 @@
   "xml/compteRendu/CRSANR5L17S2027O1N097.xml": "RUANR5L17S2027IDS31120",
   "xml/compteRendu/CRSANR5L17S2027O1N096.xml": "RUANR5L17S2027IDS31119"
  },
- "derniere_execution": "2026-12-14T21:13:15+00:00",
- "dernier_quotidien": "2026-12-14T21:13:15+00:00",
+ "derniere_execution": "2026-12-15T03:38:07+00:00",
+ "dernier_quotidien": "2026-12-15T03:38:07+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -916,7 +916,22 @@
    "id": 57,
    "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur la deuxième partie et l'article liminaire du projet de loi de financement  de </b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
    "dossier": "DLR5L17N55396"
+  },
+  "10423": {
+   "id": 59,
+   "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027</b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
+   "dossier": "DLR5L17N55398"
+  },
+  "10424": {
+   "id": 60,
+   "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027</b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
+   "dossier": "DLR5L17N55398"
+  },
+  "10425": {
+   "id": 61,
+   "legende": "✅ <b>Garantir l’information et la protection effective des victimes de violences sexuelles lors de la libération de leur agresseur : texte de compromis ave</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte prévoit d'informer systématiquement les victimes de violences sexuelles de toute remise en liberté, provisoire ou définitive, de leur agresseur mis en examen ou condamné, ainsi que des interdictions ou obligations prononcées. Il impose l'assortiment automatique de mesures d'éloignement et d'interdiction de contact lors de la libération, sauf décision contraire motivée, et permet aux victimes de formuler des observations écrites. Enfin, il institue un guichet unique national de suivi des victimes chargé de </blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n\n#Lois",
+   "dossier": "DLR5L17N52743"
   }
  },
- "canal_maj": "2026-12-14"
+ "canal_maj": "2026-12-15"
 }
