@@ -1,6 +1,6 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e9978e-6629b59027583\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e9bcde-662a567f74aab\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26c4d-662a229754351\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339d5-66279ad76d01a\""
  },
@@ -704,9 +704,11 @@
   "xml/compteRendu/CRSANR5L17S2027O1N094.xml": "RUANR5L17S2027IDS31117",
   "xml/compteRendu/CRSANR5L17S2027O1N098.xml": "RUANR5L17S2027IDS31121",
   "xml/compteRendu/CRSANR5L17S2027O1N097.xml": "RUANR5L17S2027IDS31120",
-  "xml/compteRendu/CRSANR5L17S2027O1N096.xml": "RUANR5L17S2027IDS31119"
+  "xml/compteRendu/CRSANR5L17S2027O1N096.xml": "RUANR5L17S2027IDS31119",
+  "xml/compteRendu/CRSANR5L17S2027O1N100.xml": "RUANR5L17S2027IDS31150",
+  "xml/compteRendu/CRSANR5L17S2027O1N099.xml": "RUANR5L17S2027IDS31165"
  },
- "derniere_execution": "2026-12-15T03:38:07+00:00",
+ "derniere_execution": "2026-12-15T10:20:24+00:00",
  "dernier_quotidien": "2026-12-15T03:38:07+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
@@ -930,7 +932,8 @@
   "10425": {
    "id": 61,
    "legende": "✅ <b>Garantir l’information et la protection effective des victimes de violences sexuelles lors de la libération de leur agresseur : texte de compromis ave</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte prévoit d'informer systématiquement les victimes de violences sexuelles de toute remise en liberté, provisoire ou définitive, de leur agresseur mis en examen ou condamné, ainsi que des interdictions ou obligations prononcées. Il impose l'assortiment automatique de mesures d'éloignement et d'interdiction de contact lors de la libération, sauf décision contraire motivée, et permet aux victimes de formuler des observations écrites. Enfin, il institue un guichet unique national de suivi des victimes chargé de </blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n\n#Lois",
-   "dossier": "DLR5L17N52743"
+   "dossier": "DLR5L17N52743",
+   "debat": true
   }
  },
  "canal_maj": "2026-12-15"

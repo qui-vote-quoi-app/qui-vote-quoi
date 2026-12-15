@@ -1,8 +1,51 @@
 {
  "uid": "VTANR5L17V10425",
  "num": 10425,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-15T03:37:50+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N100",
+ "seance_jour": "lundi 14 décembre 2026",
+ "contexte": "Le texte examiné, issu de la commission mixte paritaire, vise à rendre obligatoire l'information des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur. Il prévoit également de renforcer les mesures de protection associées, notamment par des interdictions de contact ou de rapprochement géographique et l'accès à des dispositifs de téléprotection.",
+ "pour": [
+  {
+   "resume": "Le texte garantit aux victimes une information systématique sur la libération de l'auteur des faits afin qu'elles puissent se préparer et assurer leur sécurité.",
+   "citation": "Elle doit garantir que l'information leur soit transmise, afin qu'elles puissent anticiper, se préparer et prendre les dispositions nécessaires à leur sécurité.",
+   "acteur": "PA841853",
+   "nom": "Mme Céline Hervieu",
+   "qualite": "",
+   "syceron": [
+    "4257938"
+   ]
+  },
+  {
+   "resume": "La proposition de loi instaure automatiquement des mesures de protection telles que l'interdiction de contact et de rapprochement géographique lors de la sortie de détention.",
+   "citation": "Sauf décision contraire spécialement motivée, la libération devra s'accompagner d'interdictions de contact et de rapprochement géographique avec la victime.",
+   "acteur": "PA608826",
+   "nom": "Mme Virginie Duby-Muller",
+   "qualite": "",
+   "syceron": [
+    "4257944",
+    "4257785"
+   ]
+  },
+  {
+   "resume": "Le dispositif permet à la victime de faire valoir ses observations auprès du juge et d'accéder à un dispositif d'alerte tel que le téléphone grave danger.",
+   "citation": "Sur cette base, elle pourra se voir attribuer un téléphone grave danger, y compris dans d'autres cas que celui des violences conjugales.",
+   "acteur": "PA841885",
+   "nom": "M. Arnaud Bonnet",
+   "qualite": "",
+   "syceron": [
+    "4257791"
+   ]
+  }
+ ],
+ "contre": [],
+ "ecartes": [
+  "Argument pour n°4 : la citation ne figure pas mot pour mot dans P5."
+ ],
+ "genere_le": "2026-12-15T10:20:15+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-15T10:20:15+00:00"
 }
