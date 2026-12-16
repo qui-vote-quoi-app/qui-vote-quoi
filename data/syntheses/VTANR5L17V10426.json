@@ -1,8 +1,112 @@
 {
  "uid": "VTANR5L17V10426",
  "num": 10426,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-16T00:33:02+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N100",
+ "seance_jour": "lundi 14 décembre 2026",
+ "contexte": "Le texte soumis au vote est issu de la commission mixte paritaire sur la proposition de loi réformant le fonctionnement du titre-restaurant. Il vise à pérenniser l'achat de produits alimentaires avec ce titre tout en instaurant deux plafonds de dépense distincts selon que l'usage s'effectue en restaurant ou en magasin.",
+ "pour": [
+  {
+   "resume": "La mesure pérennise la possibilité d'acheter des produits alimentaires pour protéger le pouvoir d'achat des salariés tout en soutenant l'activité des restaurateurs.",
+   "citation": "Ce texte pérennise enfin la possibilité d'utiliser les titres-restaurant pour l'achat de produits alimentaires, après quatre années de prolongations au coup par coup.",
+   "acteur": "PA608826",
+   "nom": "Mme Virginie Duby-Muller",
+   "qualite": "",
+   "syceron": [
+    "4258364",
+    "4258505"
+   ]
+  },
+  {
+   "resume": "Le double plafond journalier favorise la restauration traditionnelle et préserve le lien social ainsi que la vitalité des commerces de proximité.",
+   "citation": "Le plafond applicable dans les restaurants sera supérieur de 20 % à 50 % à celui qui prévaudra pour les achats dans la grande distribution",
+   "acteur": "PA720092",
+   "nom": "M. Richard Ramos",
+   "qualite": "",
+   "syceron": [
+    "4258520",
+    "4258522",
+    "4258524",
+    "4258526",
+    "4258531",
+    "4258533"
+   ]
+  },
+  {
+   "resume": "Le texte apporte de la souplesse en autorisant l'utilisation du titre les dimanches, jours fériés et pour les commandes à distance ou livraisons.",
+   "citation": "Les titres pourront être utilisés tous les jours, y compris le dimanche et les jours fériés - la CMP a rétabli cette disposition.",
+   "acteur": "PA608826",
+   "nom": "Mme Virginie Duby-Muller",
+   "qualite": "",
+   "syceron": [
+    "4258364",
+    "4258505"
+   ]
+  },
+  {
+   "resume": "Le texte améliore l'équilibre économique pour les commerçants en interdisant les remises aux employeurs et en prévoyant un agrément des émetteurs.",
+   "citation": "Ces remises seront interdites dès le 1er janvier 2027. Chaque commerçant recevra chaque année le détail des commissions qu'il acquitte et les émetteurs devront désormais obtenir un agrément.",
+   "acteur": "PA794470",
+   "nom": "Mme Félicie Gérard",
+   "qualite": "",
+   "syceron": [
+    "4258552"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "L'instauration d'un plafond spécifique pour les achats alimentaires complique les courses du quotidien des salariés et restreint leur liberté d'utilisation.",
+   "citation": "Vous voulez les autoriser à utiliser leurs titres-restaurant pour acheter des produits alimentaires et faire la popote pour leur déjeuner en entreprise, très bien. Mais ce texte fixe une part maximale de courses en commerce alimentaire.",
+   "acteur": "PA793736",
+   "nom": "M. Hadrien Clouet",
+   "qualite": "",
+   "syceron": [
+    "4258330",
+    "4258338"
+   ]
+  },
+  {
+   "resume": "L'absence de plafonnement immédiat des commissions prélevées par les sociétés émettrices pénalise lourdement les restaurateurs et commerçants.",
+   "citation": "Vous avez obstinément refusé d'encadrer les 5 % de frais extorqués à chacun de ceux qui acceptent les titres-restaurant. Ces 5 %, c'est trois fois plus que pour un paiement par carte bancaire.",
+   "acteur": "PA793736",
+   "nom": "M. Hadrien Clouet",
+   "qualite": "",
+   "syceron": [
+    "4258330",
+    "4258338"
+   ]
+  },
+  {
+   "resume": "Le compromis supprime le bénéfice des titres-restaurant pour les salariés en congé maternité, paternité ou d'accueil de l'enfant.",
+   "citation": "Quand le texte est sorti de notre assemblée, les jours de congé de maternité, de paternité et de naissance comptaient parmi les jours d'éligibilité au titre-restaurant.",
+   "acteur": "PA793736",
+   "nom": "M. Hadrien Clouet",
+   "qualite": "",
+   "syceron": [
+    "4258330",
+    "4258338"
+   ]
+  },
+  {
+   "resume": "L'utilisation de fonds publics via des exonérations sociales ne s'accompagne d'aucune exigence en matière de transition vers une alimentation durable.",
+   "citation": "cette réforme aurait pu être l'occasion de faire évoluer le titre-restaurant pour en faire un outil de soutien à notre souveraineté alimentaire et de transition vers une alimentation plus durable.",
+   "acteur": "PA841713",
+   "nom": "M. Boris Tavernier",
+   "qualite": "",
+   "syceron": [
+    "4258509",
+    "4258536",
+    "4258516",
+    "4258541"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-16T06:09:20+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-16T06:09:20+00:00"
 }

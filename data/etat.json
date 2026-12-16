@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e9e8b0-662af77f78916\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26c4d-662a229754351\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1eb4ca0-662b47ebe3155\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d271fd-662b64672c2ee\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339d5-66279ad76d01a\""
  },
  "dernier_num": 10429,
@@ -706,9 +706,10 @@
   "xml/compteRendu/CRSANR5L17S2027O1N097.xml": "RUANR5L17S2027IDS31120",
   "xml/compteRendu/CRSANR5L17S2027O1N096.xml": "RUANR5L17S2027IDS31119",
   "xml/compteRendu/CRSANR5L17S2027O1N100.xml": "RUANR5L17S2027IDS31150",
-  "xml/compteRendu/CRSANR5L17S2027O1N099.xml": "RUANR5L17S2027IDS31165"
+  "xml/compteRendu/CRSANR5L17S2027O1N099.xml": "RUANR5L17S2027IDS31165",
+  "xml/compteRendu/CRSANR5L17S2027O1N101.xml": "RUANR5L17S2027IDS31127"
  },
- "derniere_execution": "2026-12-16T00:33:14+00:00",
+ "derniere_execution": "2026-12-16T06:09:29+00:00",
  "dernier_quotidien": "2026-12-16T00:33:14+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
@@ -938,12 +939,14 @@
   "10426": {
    "id": 63,
    "legende": "✅ <b>Moderniser et rééquilibrer le fonctionnement du titre-restaurant : texte de compromis avec le Sénat</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte officialise la dématérialisation totale des titres-restaurant et encadre leur émission par les employeurs ou des entreprises spécialisées. Il interdit les rabais financiers lors de la vente des titres aux employeurs et impose aux émetteurs d'informer chaque année les commerçants sur les frais appliqués. De plus, il offre la possibilité aux salariés de faire don de leurs titres à des associations d'aide alimentaire et prolonge jusqu'en décembre 2027 le dispositif permettant d'acheter des produits alimentair</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · DEM · HOR · LIOT · GDR · UDR · NI\n⬜ LFI-NFP · ECOS\n\n#AffairesSociales",
-   "dossier": "DLR5L17N54445"
+   "dossier": "DLR5L17N54445",
+   "debat": true
   },
   "10427": {
    "id": 64,
    "legende": "✅ <b>Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : texte de compromis avec le Sénat</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte renforce la sécurité des réseaux et des systèmes d'information pour les activités d'importance vitale et les infrastructures critiques. Il définit des obligations de cybersécurité, de notification des incidents et de résilience pour les entités essentielles et importantes. Enfin, il adapte le cadre législatif national et financier pour intégrer les règlements européens relatifs à la cybersécurité et à la résilience opérationnelle numérique.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · ECOS · DEM · HOR · LIOT · UDR · NI\n🟥 LFI-NFP\n⬜ GDR\n\n#CommissionSpeciale",
-   "dossier": "DLR5L17N50731"
+   "dossier": "DLR5L17N50731",
+   "debat": true
   },
   "10429": {
    "id": 65,

@@ -1,8 +1,89 @@
 {
  "uid": "VTANR5L17V10427",
  "num": 10427,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-16T00:33:02+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N100",
+ "seance_jour": "lundi 14 décembre 2026",
+ "contexte": "Le vote porte sur l'adoption définitive du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, dans sa version issue de la commission mixte paritaire. Ce texte vise notamment à transposer en droit français les directives européennes NIS 2 et REC, tout en s'adaptant au règlement Dora, afin d'étendre les exigences de sécurité à un plus grand nombre d'entités publiques et privées.",
+ "pour": [
+  {
+   "resume": "Le compromis clarifie les obligations, adapte les sanctions de manière proportionnée et organise efficacement la gestion et le signalement des crises informatiques.",
+   "citation": "Le premier apport de la CMP est d'avoir clarifié le périmètre des obligations : le compromis précise les secteurs concernés et la distinction entre entités essentielles et entités importantes. Il ajuste également les mesures de contrôle et les sanctions.",
+   "acteur": "PA721632",
+   "nom": "Mme Patricia Lemoine",
+   "qualite": "",
+   "syceron": [
+    "4258494",
+    "4258603",
+    "4258605",
+    "4258607"
+   ]
+  },
+  {
+   "resume": "La mise en place de plans de remédiation plutôt que de peines pécuniaires permet de faire progresser la sécurité des structures sans fragiliser leurs finances.",
+   "citation": "Il s'agit de faire progresser le niveau de sécurité des entités concernées, plutôt que de les fragiliser davantage par des sanctions financières.",
+   "acteur": "PA841243",
+   "nom": "M. Sébastien Saint-Pasteur",
+   "qualite": "",
+   "syceron": [
+    "4258624",
+    "4258629",
+    "4258637"
+   ]
+  },
+  {
+   "resume": "La suppression de contraintes excessives par rapport aux normes européennes protège les entreprises nationales contre les désavantages concurrentiels.",
+   "citation": "Dans un marché européen harmonisé, notre ambition doit être d'élever le niveau de protection sans créer de désavantage compétitif par une surtransposition.",
+   "acteur": "PA608826",
+   "nom": "Mme Virginie Duby-Muller",
+   "qualite": "",
+   "syceron": [
+    "4258640",
+    "4258646"
+   ]
+  },
+  {
+   "resume": "L'extension des contrôles de sécurité aux sous-traitants est indispensable pour préserver la continuité d'activité des infrastructures sensibles face aux cyberattaques.",
+   "citation": "L'analyse des dépendances a enfin été élargie aux sous-traitants, ce qui était indispensable pour assurer la résilience des opérateurs.",
+   "acteur": "PA794778",
+   "nom": "Mme Sandra Regol",
+   "qualite": "",
+   "syceron": [
+    "4258652"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le refus de réintégrer l'interdiction des portes dérobées dans les messageries chiffrées fragilise les libertés publiques, les données personnelles et la sécurité technique.",
+   "citation": "Il visait à inscrire dans la loi l'interdiction pour les fournisseurs de services de messagerie chiffrée d'insérer des portes dérobées ou des clés maîtresses. Il s'agissait non seulement de préserver nos libertés et nos données personnelles, mais aussi d'éviter de compromettre l'intégrité technique",
+   "acteur": "PA841845",
+   "nom": "M. Arnaud Saint-Martin",
+   "qualite": "",
+   "syceron": [
+    "4258611",
+    "4258616",
+    "4258618"
+   ]
+  },
+  {
+   "resume": "Le texte n'apporte pas de réponse suffisante face aux vulnérabilités logicielles exploitées par l'intelligence artificielle et aggrave la dépendance aux entreprises étrangères.",
+   "citation": "Il faut voir au-delà de ce projet de loi, qui n'endiguera pas la vulnérabilité systémique de nos infrastructures numériques. Aujourd'hui, les alertes convergent pour nous prévenir des menaces que constituent les capacités de l'intelligence artificielle",
+   "acteur": "PA841845",
+   "nom": "M. Arnaud Saint-Martin",
+   "qualite": "",
+   "syceron": [
+    "4258611",
+    "4258616",
+    "4258618"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-16T06:08:47+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-16T06:08:47+00:00"
 }
