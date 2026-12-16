@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e9bcde-662a567f74aab\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1e9e8b0-662af77f78916\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d26c4d-662a229754351\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339d5-66279ad76d01a\""
  },
- "dernier_num": 10425,
+ "dernier_num": 10429,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -708,8 +708,8 @@
   "xml/compteRendu/CRSANR5L17S2027O1N100.xml": "RUANR5L17S2027IDS31150",
   "xml/compteRendu/CRSANR5L17S2027O1N099.xml": "RUANR5L17S2027IDS31165"
  },
- "derniere_execution": "2026-12-15T10:20:24+00:00",
- "dernier_quotidien": "2026-12-15T03:38:07+00:00",
+ "derniere_execution": "2026-12-16T00:33:14+00:00",
+ "dernier_quotidien": "2026-12-16T00:33:14+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -934,7 +934,22 @@
    "legende": "✅ <b>Garantir l’information et la protection effective des victimes de violences sexuelles lors de la libération de leur agresseur : texte de compromis ave</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte prévoit d'informer systématiquement les victimes de violences sexuelles de toute remise en liberté, provisoire ou définitive, de leur agresseur mis en examen ou condamné, ainsi que des interdictions ou obligations prononcées. Il impose l'assortiment automatique de mesures d'éloignement et d'interdiction de contact lors de la libération, sauf décision contraire motivée, et permet aux victimes de formuler des observations écrites. Enfin, il institue un guichet unique national de suivi des victimes chargé de </blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI\n\n#Lois",
    "dossier": "DLR5L17N52743",
    "debat": true
+  },
+  "10426": {
+   "id": 63,
+   "legende": "✅ <b>Moderniser et rééquilibrer le fonctionnement du titre-restaurant : texte de compromis avec le Sénat</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte officialise la dématérialisation totale des titres-restaurant et encadre leur émission par les employeurs ou des entreprises spécialisées. Il interdit les rabais financiers lors de la vente des titres aux employeurs et impose aux émetteurs d'informer chaque année les commerçants sur les frais appliqués. De plus, il offre la possibilité aux salariés de faire don de leurs titres à des associations d'aide alimentaire et prolonge jusqu'en décembre 2027 le dispositif permettant d'acheter des produits alimentair</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · DEM · HOR · LIOT · GDR · UDR · NI\n⬜ LFI-NFP · ECOS\n\n#AffairesSociales",
+   "dossier": "DLR5L17N54445"
+  },
+  "10427": {
+   "id": 64,
+   "legende": "✅ <b>Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : texte de compromis avec le Sénat</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte renforce la sécurité des réseaux et des systèmes d'information pour les activités d'importance vitale et les infrastructures critiques. Il définit des obligations de cybersécurité, de notification des incidents et de résilience pour les entités essentielles et importantes. Enfin, il adapte le cadre législatif national et financier pour intégrer les règlements européens relatifs à la cybersécurité et à la résilience opérationnelle numérique.</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · SOC · DR · ECOS · DEM · HOR · LIOT · UDR · NI\n🟥 LFI-NFP\n⬜ GDR\n\n#CommissionSpeciale",
+   "dossier": "DLR5L17N50731"
+  },
+  "10429": {
+   "id": 65,
+   "legende": "✅ <b>Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle </b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte autorise le déblocage exceptionnel et anticipé des droits liés à la participation et à l'intéressement affectés à un plan d'épargne salariale avant 2026, dans la limite d'un plafond de 5 000 euros et sous réserve d'un accord collectif ou d'une décision de l'employeur. Il assouplit les conditions de rachat ou de souscription d'actions pour les salariés et étend les motifs de déblocage anticipé aux cas de naissance ou d'adoption. Enfin, il encadre l'échange de données entre les gestionnaires de dispositifs d</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · DR · DEM · HOR · LIOT · UDR · NI\n🟥 LFI-NFP · SOC · ECOS · GDR\n\n#AffairesSociales",
+   "dossier": "DLR5L17N53699"
   }
  },
- "canal_maj": "2026-12-15"
+ "canal_maj": "2026-12-16"
 }
