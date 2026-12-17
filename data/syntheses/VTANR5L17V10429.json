@@ -1,8 +1,111 @@
 {
  "uid": "VTANR5L17V10429",
  "num": 10429,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-16T00:33:02+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N101",
+ "seance_jour": "mardi 15 décembre 2026",
+ "contexte": "Le vote porte sur le texte de compromis élaboré en commission mixte paritaire d'une proposition de loi sur l'épargne salariale. Le dispositif prévoit une mesure temporaire permettant aux salariés de débloquer par anticipation jusqu'à 7 500 euros d'épargne exonérée d'impôt pour acheter des biens ou des services. Il instaure également de nouveaux motifs permanents de déblocage anticipé liés à la famille, notamment dès l'arrivée d'un premier enfant ou en cas de maladie grave d'un enfant à charge.",
+ "pour": [
+  {
+   "resume": "La mesure redonne du pouvoir d'achat face à l'inflation sans entraîner de dépenses publiques supplémentaires, en permettant aux salariés d'accéder à l'argent qu'ils ont eux-mêmes gagné.",
+   "citation": "Nous avons l'occasion d'accorder un coup de pouce concret aux salariés, un coup de pouce opérationnel, sans dépense publique supplémentaire.",
+   "acteur": "PA642847",
+   "nom": "M. Thibault Bazin",
+   "qualite": "",
+   "syceron": [
+    "4259612",
+    "4259619",
+    "4259626"
+   ]
+  },
+  {
+   "resume": "L'ouverture de nouveaux cas de déblocage pour la naissance d'un premier enfant ou un problème de santé majeur d'un enfant offre un soutien durable et nécessaire aux familles.",
+   "citation": "Je pense notamment à la possibilité, désormais pérenne, de débloquer son épargne salariale dès la naissance ou l'adoption d'un premier enfant, alors qu'il fallait jusqu'à présent attendre l'arrivée du troisième.",
+   "acteur": "PA840135",
+   "nom": "M. Alexandre Dufosset",
+   "qualite": "",
+   "syceron": [
+    "4259492",
+    "4259502"
+   ]
+  },
+  {
+   "resume": "Le texte favorise le développement de l'actionnariat salarié, ce qui participe à la réduction des inégalités de patrimoine et à l'ancrage économique des entreprises.",
+   "citation": "En premier lieu, l'actionnariat salarié contribue à réduire les inégalités de patrimoine. Il permet à des salariés, notamment ceux qui disposent de peu de patrimoine financier, d'accéder à la propriété du capital de leur entreprise.",
+   "acteur": "PA840701",
+   "nom": "M. Bernard Chaix",
+   "qualite": "",
+   "syceron": [
+    "4259478"
+   ]
+  },
+  {
+   "resume": "La mobilisation d'une part de l'épargne accumulée permet d'injecter des fonds dans l'économie réelle pour faire face à la baisse du pouvoir d'achat.",
+   "citation": "le pouvoir d'achat a reculé de 0,6 % au deuxième trimestre, alors que les Français épargnent plus de 17 % de leurs revenus. Permettre la mobilisation d'une partie de cette épargne pour l'économie réelle relève du bon sens.",
+   "acteur": "PA842147",
+   "nom": "M. Christophe Mongardien",
+   "qualite": "",
+   "syceron": [
+    "4259583"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le dispositif ne bénéficie pas à l'ensemble des travailleurs et favorise surtout les cadres des grandes structures, au détriment des employés de petites entreprises et des agents publics.",
+   "citation": "En réalité, essentiellement aux cadres et à ceux dont les rémunérations sont les plus élevées. Pas aux indépendants, ni aux agents publics, ni aux millions de salariés de TPE et de PME qui n'ont jamais vu la couleur d'un plan d'épargne salariale.",
+   "acteur": "PA840939",
+   "nom": "Mme Océane Godard",
+   "qualite": "",
+   "syceron": [
+    "4259602",
+    "4259606",
+    "4259608"
+   ]
+  },
+  {
+   "resume": "Les exonérations fiscales et sociales associées au déblocage privent la sécurité sociale et les régimes de retraite de recettes et réduisent les droits futurs des salariés.",
+   "citation": "ces sommes sont exonérées de cotisations sociales, ce qui signifie que chaque euro débloqué représente un euro de moins pour la sécurité sociale, la branche famille et les retraites de demain.",
+   "acteur": "PA840939",
+   "nom": "Mme Océane Godard",
+   "qualite": "",
+   "syceron": [
+    "4259602",
+    "4259606",
+    "4259608"
+   ]
+  },
+  {
+   "resume": "L'expérience passée montre que ce mécanisme ne relance pas efficacement la consommation et détourne du véritable levier de pouvoir d'achat que constitue la hausse directe des salaires.",
+   "citation": "Nous vous avons expliqué mille fois que ce dispositif avait déjà été testé : il ne relance pas la consommation, il diminue les recettes de l'État, les fonds débloqués n'alimentent pas l'économie réelle et il ignore des millions de travailleuses et de travailleurs.",
+   "acteur": "PA795318",
+   "nom": "M. Louis Boyard",
+   "qualite": "",
+   "syceron": [
+    "4259589",
+    "4259593",
+    "4259598"
+   ]
+  },
+  {
+   "resume": "Les organisations syndicales s'opposent au texte en affirmant que l'amélioration du niveau de vie doit passer par des augmentations de salaires plutôt que par l'épargne.",
+   "citation": "plusieurs organisations syndicales ont pris position contre votre texte. La CGT a appelé à le rejeter, estimant que, si l'on veut augmenter le revenu, il faut augmenter les salaires.",
+   "acteur": "PA793736",
+   "nom": "M. Hadrien Clouet",
+   "qualite": "",
+   "syceron": [
+    "4259638",
+    "4259643",
+    "4259645",
+    "4259647"
+   ]
+  }
+ ],
+ "ecartes": [],
+ "genere_le": "2026-12-17T11:59:13+00:00",
+ "modele": "gemini:gemini-flash-latest",
+ "derniere_tentative": "2026-12-17T11:59:13+00:00"
 }

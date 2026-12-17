@@ -4,7 +4,7 @@
   "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d27d60-662ca66120a5b\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339d5-66279ad76d01a\""
  },
- "dernier_num": 10502,
+ "dernier_num": 10460,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -707,10 +707,13 @@
   "xml/compteRendu/CRSANR5L17S2027O1N096.xml": "RUANR5L17S2027IDS31119",
   "xml/compteRendu/CRSANR5L17S2027O1N100.xml": "RUANR5L17S2027IDS31150",
   "xml/compteRendu/CRSANR5L17S2027O1N099.xml": "RUANR5L17S2027IDS31165",
-  "xml/compteRendu/CRSANR5L17S2027O1N101.xml": "RUANR5L17S2027IDS31127"
+  "xml/compteRendu/CRSANR5L17S2027O1N101.xml": "RUANR5L17S2027IDS31127",
+  "xml/compteRendu/CRSANR5L17S2027O1N102.xml": "RUANR5L17S2027IDS31128",
+  "xml/compteRendu/CRSANR5L17S2027O1N104.xml": "RUANR5L17S2027IDS31129",
+  "xml/compteRendu/CRSANR5L17S2027O1N103.xml": "RUANR5L17S2027IDS31169"
  },
- "derniere_execution": "2026-12-17T11:06:40+00:00",
- "dernier_quotidien": "2026-12-16T15:29:56+00:00",
+ "derniere_execution": "2026-12-17T11:59:20+00:00",
+ "dernier_quotidien": "2026-12-17T11:59:20+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -951,7 +954,8 @@
   "10429": {
    "id": 65,
    "legende": "✅ <b>Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle </b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte autorise le déblocage exceptionnel et anticipé des droits liés à la participation et à l'intéressement affectés à un plan d'épargne salariale avant 2026, dans la limite d'un plafond de 5 000 euros et sous réserve d'un accord collectif ou d'une décision de l'employeur. Il assouplit les conditions de rachat ou de souscription d'actions pour les salariés et étend les motifs de déblocage anticipé aux cas de naissance ou d'adoption. Enfin, il encadre l'échange de données entre les gestionnaires de dispositifs d</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · DR · DEM · HOR · LIOT · UDR · NI\n🟥 LFI-NFP · SOC · ECOS · GDR\n\n#AffairesSociales",
-   "dossier": "DLR5L17N53699"
+   "dossier": "DLR5L17N53699",
+   "debat": true
   },
   "10460": {
    "id": 67,
