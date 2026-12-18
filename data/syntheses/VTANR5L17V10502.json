@@ -1,8 +1,90 @@
 {
  "uid": "VTANR5L17V10502",
  "num": 10502,
- "statut": "en_attente",
+ "statut": "publiee",
  "cree_le": "2026-12-17T11:05:15+00:00",
- "tentatives": 0,
- "erreurs": []
+ "tentatives": 1,
+ "erreurs": [],
+ "cr": "CRSANR5L17S2027O1N104",
+ "seance_jour": "mercredi 16 décembre 2026",
+ "contexte": "L'Assemblée nationale examine, en nouvelle lecture, l'ensemble du projet de loi visant la relance et la décentralisation du logement. Ce texte aborde des sujets variés tels que la rénovation urbaine, le statut du bailleur privé, le diagnostic de performance énergétique (DPE) et des mesures d'urgence pour les zones sinistrées, tout en suscitant de vives discussions sur la politique du logement menée au cours de la dernière décennie.",
+ "pour": [
+  {
+   "resume": "Le texte offre des avancées concrètes, notamment pour le renouvellement urbain et l'aide aux zones touchées par des incendies.",
+   "citation": "Ce texte comporte des avancées, comme les mesures express pour les mégafeux des Landes et de la Gironde, les OIL ou l'Anru 3, qui concernera aussi bien la France métropolitaine que les outre-mer.",
+   "acteur": "PA793122",
+   "nom": "M. Romain Daubié",
+   "qualite": "",
+   "syceron": [
+    "4262102"
+   ]
+  },
+  {
+   "resume": "La volonté de compromis permet d'apporter des réponses nécessaires aux difficultés des propriétaires tout en maintenant des ambitions de rénovation.",
+   "citation": "Grâce au travail de notre excellente collègue et rapporteure Annaïg Le Meur , nous sommes parvenus à une rédaction équilibrée, qui tient compte des difficultés rencontrées par les propriétaires, sans renoncer à nos ambitions en matière de rénovation énergétique.",
+   "acteur": "PA841801",
+   "nom": "Mme Danièle Carteron",
+   "qualite": "",
+   "syceron": [
+    "4262311",
+    "4262312",
+    "4262313",
+    "4262314"
+   ]
+  }
+ ],
+ "contre": [
+  {
+   "resume": "Le texte ne résout pas la crise du logement et favorise les multipropriétaires au détriment des primo-accédants et du logement social.",
+   "citation": "ce texte poursuit la philosophie des autres lois votées sous la Macronie : on relance de l'investissement locatif qui va aider les multipropriétaires, mais pas les primo-accédants, ni le logement abordable",
+   "acteur": "PA721270",
+   "nom": "M. Stéphane Peu",
+   "qualite": "",
+   "syceron": [
+    "4262264"
+   ]
+  },
+  {
+   "resume": "La politique menée depuis dix ans a aggravé la pénurie de logements et le texte actuel maintient des contraintes excessives.",
+   "citation": "Face à cet aveu d'échec et à la pénurie de logements, les politiques macronistes vous proposent un plan avec toujours plus de normes, toujours plus de contraintes, toujours plus de délais qui créent des problèmes pour les investisseurs.",
+   "acteur": "PA841769",
+   "nom": "M. Éric Michoux",
+   "qualite": "",
+   "syceron": [
+    "4262270",
+    "4262272",
+    "4262274",
+    "4262276",
+    "4262278",
+    "4262280",
+    "4262284"
+   ]
+  },
+  {
+   "resume": "Le projet de loi passe à côté des grands enjeux structurels et ne remet pas en cause les carcans normatifs jugés bloquants pour la construction.",
+   "citation": "Ce projet de loi arrive un peu tard ; il essaie d'éteindre l'incendie après la catastrophe que nous vivons depuis dix ans. Il passe à côté des grands enjeux de la réforme du logement.",
+   "acteur": "PA793246",
+   "nom": "M. Frédéric Falcon",
+   "qualite": "",
+   "syceron": [
+    "4262287",
+    "4262289",
+    "4262300",
+    "4262301",
+    "4262303",
+    "4262304",
+    "4262305",
+    "4262306",
+    "4262307",
+    "4262308",
+    "4262309"
+   ]
+  }
+ ],
+ "ecartes": [
+  "Argument pour n°3 : la citation ne figure pas mot pour mot dans P3."
+ ],
+ "genere_le": "2026-12-18T10:43:18+00:00",
+ "modele": "gemini:gemini-flash-lite-latest",
+ "derniere_tentative": "2026-12-18T10:43:18+00:00"
 }

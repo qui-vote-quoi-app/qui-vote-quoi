@@ -1,10 +1,10 @@
 {
  "etags": {
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1edb307-662d2aa91cefb\"",
-  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d27d60-662ca66120a5b\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip": "\"1edb307-662e1c0a90709\"",
+  "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip": "\"d27db4-662de827dcdaf\"",
   "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip": "\"b339d5-66279ad76d01a\""
  },
- "dernier_num": 10460,
+ "dernier_num": 10502,
  "cr_index": {
   "xml/compteRendu/CRSANR5L17S2025O1N037.xml": "RUANR5L17S2025IDS28624",
   "xml/compteRendu/CRSANR5L17S2025O1N079.xml": "RUANR5L17S2025IDS28912",
@@ -712,8 +712,8 @@
   "xml/compteRendu/CRSANR5L17S2027O1N104.xml": "RUANR5L17S2027IDS31129",
   "xml/compteRendu/CRSANR5L17S2027O1N103.xml": "RUANR5L17S2027IDS31169"
  },
- "derniere_execution": "2026-12-17T18:03:55+00:00",
- "dernier_quotidien": "2026-12-17T11:59:20+00:00",
+ "derniere_execution": "2026-12-18T10:43:26+00:00",
+ "dernier_quotidien": "2026-12-18T10:43:26+00:00",
  "resumes_restants": 0,
  "canal_accueil": 3,
  "canal_messages": {
@@ -963,25 +963,26 @@
    "dossier": "DLR5L17N55411"
   },
   "10461": {
-   "id": 69,
+   "id": 74,
    "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur la troisième partie et l'ensemble du projet de loi de financement de la sécuri</b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
    "dossier": "DLR5L17N55411"
   },
   "10462": {
-   "id": 70,
+   "id": 75,
    "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur la seconde partie du projet de loi de finances pour 2027</b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
    "dossier": "DLR5L17N55412"
   },
   "10463": {
-   "id": 71,
+   "id": 76,
    "legende": "❌ <b>Motion de censure · Engagement de la responsabilité du Gouvernement sur la seconde partie du projet de loi de finances pour 2027</b> · rejeté\n<i>Le Gouvernement reste en place.</i>\n\n<blockquote>Les député.e.s signataires demandent le renversement du Gouvernement. Seuls les votes pour sont comptés : si la motion réunit la majorité absolue des député.e.s (289 voix quand l'Assemblée est au complet), le Gouvernement doit démissionner.</blockquote>\n\n<b>Le vote des groupes</b>\n🟦 RN · EPR · LFI-NFP · SOC · DR · ECOS · DEM · HOR · LIOT · GDR · UDR · NI",
    "dossier": "DLR5L17N55412"
   },
   "10502": {
-   "id": 72,
+   "id": 77,
    "legende": "✅ <b>La relance et la décentralisation du logement : nouvelle lecture</b> · adopté\n\n<b>📄 Ce que prévoit le texte</b>\n<blockquote expandable>Le texte met en place un troisième programme national de renouvellement urbain et adapte les règles d'urbanisme pour accompagner les projets d'intérêt national et les évolutions démographiques. Il habilite le Gouvernement à simplifier par ordonnance diverses procédures d'urbanisme et d'expropriation, tout en modifiant la fiscalité immobilière dans certaines zones. Il introduit des mesures visant à accélérer les rénovations de bâtiments, notamment en copropriété, et renforce la décentralisation des compétences de l'</blockquote><i>Résumé rédigé par IA à partir du texte officiel.</i>\n\n<b>Le vote des groupes</b>\n🟦 EPR · SOC · DR · DEM · HOR · LIOT · NI\n🟥 LFI-NFP · GDR\n⬜ RN · ECOS · UDR\n\n#AffairesEconomiques",
-   "dossier": "DLR5L17N54608"
+   "dossier": "DLR5L17N54608",
+   "debat": true
   }
  },
- "canal_maj": "2026-12-17"
+ "canal_maj": "2026-12-18"
 }
